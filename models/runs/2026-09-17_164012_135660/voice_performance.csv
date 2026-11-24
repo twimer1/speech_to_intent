@@ -1,0 +1,3 @@
+voice,samples,correct,accuracy,mean_confidence,top_error_prediction,top_error_count
+af_bella,1278,596,0.46635367762128327,0.5189011072119077,SET_GAIN,163
+bm_george,1241,395,0.3182917002417405,0.529249805701922,SET_FILTER,226

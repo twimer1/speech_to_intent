@@ -1,0 +1,133 @@
+intent,phrase_pattern,voice_a,voice_a_samples,voice_a_accuracy,voice_b,voice_b_samples,voice_b_accuracy,accuracy_gap_a_minus_b,absolute_accuracy_gap
+ADJUST_GAIN,please adjust input {channel} down by {value} db,af_bella,4,1.0,bm_george,6,0.0,1.0,1.0
+ADJUST_GAIN,take off {value} db from channel {channel},af_bella,4,1.0,bm_george,5,0.0,1.0,1.0
+DISABLE_FILTER,could you turn off filtering for channel {channel},af_bella,2,1.0,bm_george,6,0.0,1.0,1.0
+DISABLE_FILTER,please turn off the {filter_type} filter on channel {channel},af_bella,13,0.9230769230769231,bm_george,13,0.0,0.9230769230769231,0.9230769230769231
+SET_FILTER,apply a {filter_type} cutoff of {frequency} to channel {channel},af_bella,29,0.8620689655172413,bm_george,27,0.07407407407407407,0.7879948914431673,0.7879948914431673
+SET_FILTER,please set input {channel} to a {filter_type} cutoff of {frequency},af_bella,22,0.7727272727272727,bm_george,20,0.05,0.7227272727272727,0.7227272727272727
+SET_GAIN,the gain for channel {channel} should be {value} db,af_bella,5,0.8,bm_george,12,0.08333333333333333,0.7166666666666667,0.7166666666666667
+SET_GAIN,would you put input {channel} at {value} decibels,af_bella,7,0.7142857142857143,bm_george,5,0.0,0.7142857142857143,0.7142857142857143
+ADJUST_GAIN,can you move channel {channel} down by {value} db,af_bella,4,1.0,bm_george,3,0.3333333333333333,0.6666666666666667,0.6666666666666667
+ADJUST_GAIN,adjust channel {channel} up by {value} db,af_bella,3,0.6666666666666666,bm_george,2,0.0,0.6666666666666666,0.6666666666666666
+ADJUST_GAIN,please lower channel {channel} {value} decibels,af_bella,6,0.6666666666666666,bm_george,2,0.0,0.6666666666666666,0.6666666666666666
+ADJUST_GAIN,take off {value} decibels on input {channel},af_bella,6,0.6666666666666666,bm_george,5,0.0,0.6666666666666666,0.6666666666666666
+SET_GAIN,can you put input {channel} at {value} decibels,af_bella,8,0.875,bm_george,4,0.25,0.625,0.625
+ENABLE_FEATURE,enable {feature} for input {channel},af_bella,15,0.7333333333333333,bm_george,12,0.16666666666666666,0.5666666666666667,0.5666666666666667
+SET_FILTER,set input {channel} filtering to {filter_type} at {frequency},af_bella,18,0.8888888888888888,bm_george,16,0.375,0.5138888888888888,0.5138888888888888
+ADJUST_GAIN,decrease input {channel} {number} decibels,af_bella,8,1.0,bm_george,2,0.5,0.5,0.5
+ADJUST_GAIN,input {channel} gain should move down by {value} db,af_bella,6,0.5,bm_george,6,0.0,0.5,0.5
+ADJUST_GAIN,please adjust input {channel} up by {value} db,af_bella,4,0.5,bm_george,4,0.0,0.5,0.5
+ADJUST_GAIN,please reduce channel {channel} {value} decibels,af_bella,2,0.0,bm_george,2,0.5,-0.5,0.5
+ADJUST_GAIN,take off six db from channel {channel},af_bella,2,0.5,bm_george,3,0.0,0.5,0.5
+ADJUST_GAIN,would you move channel {channel} up by {value} db,af_bella,4,1.0,bm_george,2,0.5,0.5,0.5
+DISABLE_FEATURE,please deactivate {feature},af_bella,4,0.0,bm_george,2,0.5,-0.5,0.5
+DISABLE_FILTER,disable filtering for channel {channel},af_bella,4,0.0,bm_george,2,0.5,-0.5,0.5
+DISABLE_FILTER,please disable filtering on input {channel},af_bella,4,0.0,bm_george,2,0.5,-0.5,0.5
+QUERY_STATUS,please show the gain on channel {channel},af_bella,2,0.5,bm_george,2,0.0,0.5,0.5
+SET_GAIN,configure input {channel} gain at {value} decibels,af_bella,6,0.5,bm_george,5,0.0,0.5,0.5
+SET_FILTER,input {channel} should have a {filter_type} filter at {frequency},af_bella,28,0.9285714285714286,bm_george,27,0.48148148148148145,0.44708994708994715,0.44708994708994715
+ADJUST_GAIN,decrease input {channel} {value} decibels,af_bella,3,1.0,bm_george,5,0.6,0.4,0.4
+SET_GAIN,input {channel} needs to be at {value} decibels,af_bella,6,0.5,bm_george,9,0.1111111111111111,0.3888888888888889,0.3888888888888889
+SET_FILTER,put {filter_type} at {frequency} on input {channel},af_bella,14,0.6428571428571429,bm_george,25,1.0,-0.3571428571428571,0.3571428571428571
+DISABLE_FEATURE,switch off {feature} for input {channel},af_bella,10,0.6,bm_george,19,0.2631578947368421,0.3368421052631579,0.3368421052631579
+ADJUST_GAIN,increase input {channel} {number} decibels,af_bella,3,1.0,bm_george,3,0.6666666666666666,0.33333333333333337,0.33333333333333337
+ADJUST_GAIN,increase input {channel} {value} decibels,af_bella,5,1.0,bm_george,3,0.6666666666666666,0.33333333333333337,0.33333333333333337
+ADJUST_GAIN,please decrease channel {channel} {number} decibels,af_bella,3,1.0,bm_george,3,0.6666666666666666,0.33333333333333337,0.33333333333333337
+ADJUST_GAIN,please raise channel {channel} {number} decibels,af_bella,3,1.0,bm_george,3,0.6666666666666666,0.33333333333333337,0.33333333333333337
+ADJUST_GAIN,reduce input {channel} {number} decibels,af_bella,2,1.0,bm_george,3,0.6666666666666666,0.33333333333333337,0.33333333333333337
+SET_THRESHOLD,can you change channel {channel} {feature} threshold to {value} decibels,af_bella,3,0.6666666666666666,bm_george,4,1.0,-0.33333333333333337,0.33333333333333337
+ADJUST_GAIN,channel {channel} gain needs to move down by {value} decibels,af_bella,6,0.3333333333333333,bm_george,5,0.0,0.3333333333333333,0.3333333333333333
+ADJUST_GAIN,channel {channel} gain needs to move up by {number} decibels,af_bella,6,0.3333333333333333,bm_george,9,0.0,0.3333333333333333,0.3333333333333333
+ADJUST_GAIN,input {channel} gain should move up by {value} db,af_bella,6,0.6666666666666666,bm_george,6,0.3333333333333333,0.3333333333333333,0.3333333333333333
+ADJUST_GAIN,lower input {channel} {value} decibels,af_bella,3,0.3333333333333333,bm_george,2,0.0,0.3333333333333333,0.3333333333333333
+DISABLE_FEATURE,can you turn off {feature} for input {channel},af_bella,6,0.3333333333333333,bm_george,5,0.0,0.3333333333333333,0.3333333333333333
+DISABLE_FILTER,remove the {filter_type} filter from input {channel},af_bella,15,0.3333333333333333,bm_george,11,0.0,0.3333333333333333,0.3333333333333333
+SET_GAIN,please configure input {channel} for {value} db,af_bella,9,0.3333333333333333,bm_george,6,0.0,0.3333333333333333,0.3333333333333333
+SET_THRESHOLD,put channel {channel} threshold at {value} decibels,af_bella,6,0.0,bm_george,6,0.3333333333333333,-0.3333333333333333,0.3333333333333333
+SET_GAIN,could you put input {channel} at {value} db,af_bella,5,1.0,bm_george,7,0.7142857142857143,0.2857142857142857,0.2857142857142857
+SET_FILTER,please put a {frequency} {filter_type} filter on channel {channel},af_bella,23,0.9565217391304348,bm_george,25,0.68,0.27652173913043476,0.27652173913043476
+ENABLE_FEATURE,please enable {feature} on input {channel},af_bella,11,0.2727272727272727,bm_george,17,0.0,0.2727272727272727,0.2727272727272727
+DISABLE_FEATURE,disable {feature} for input {channel},af_bella,10,0.5,bm_george,17,0.23529411764705882,0.2647058823529412,0.2647058823529412
+ADJUST_GAIN,please raise channel {channel} {value} decibels,af_bella,5,1.0,bm_george,4,0.75,0.25,0.25
+ADJUST_GAIN,please reduce channel {channel} {number} decibels,af_bella,2,0.5,bm_george,4,0.25,0.25,0.25
+DISABLE_FILTER,can you turn off filtering for channel {channel},af_bella,4,0.25,bm_george,4,0.0,0.25,0.25
+DISABLE_FILTER,would you turn off filtering for channel {channel},af_bella,4,0.25,bm_george,4,0.0,0.25,0.25
+ENABLE_FEATURE,could you turn on {feature} for input {channel},af_bella,5,0.0,bm_george,4,0.25,-0.25,0.25
+SET_GAIN,put {value} db on input {channel},af_bella,13,0.0,bm_george,8,0.25,-0.25,0.25
+ENABLE_FEATURE,switch on {feature} for input {channel},af_bella,16,0.625,bm_george,13,0.38461538461538464,0.24038461538461536,0.24038461538461536
+ADJUST_GAIN,add {number} decibels on input {channel},af_bella,7,0.5714285714285714,bm_george,9,0.3333333333333333,0.23809523809523808,0.23809523809523808
+SET_GAIN,please configure input {channel} for {value} decibels,af_bella,9,0.2222222222222222,bm_george,6,0.0,0.2222222222222222,0.2222222222222222
+ADJUST_GAIN,please increase channel {channel} {number} decibels,af_bella,2,1.0,bm_george,5,0.8,0.19999999999999996,0.19999999999999996
+SET_GAIN,input {channel} needs to be at {value} db,af_bella,11,1.0,bm_george,10,0.8,0.19999999999999996,0.19999999999999996
+ADJUST_GAIN,can you move channel {channel} up by {value} db,af_bella,4,0.5,bm_george,6,0.3333333333333333,0.16666666666666669,0.16666666666666669
+ADJUST_GAIN,please decrease channel {channel} {value} decibels,af_bella,2,0.5,bm_george,3,0.3333333333333333,0.16666666666666669,0.16666666666666669
+SET_GAIN,set the gain for channel {channel} at {value} db,af_bella,4,0.75,bm_george,12,0.5833333333333334,0.16666666666666663,0.16666666666666663
+SET_GAIN,can you put input {channel} at {value} db,af_bella,4,1.0,bm_george,7,0.8571428571428571,0.1428571428571429,0.1428571428571429
+SET_THRESHOLD,configure channel {channel} {feature} threshold at {value} db,af_bella,6,1.0,bm_george,7,0.8571428571428571,0.1428571428571429,0.1428571428571429
+SET_FILTER,give channel {channel} {frequency} {filter_type} filtering,af_bella,21,0.6666666666666666,bm_george,30,0.8,-0.13333333333333341,0.13333333333333341
+DISABLE_FEATURE,could you turn off {feature} for input {channel},af_bella,8,0.625,bm_george,6,0.5,0.125,0.125
+SET_THRESHOLD,channel {channel} should have a {feature} threshold at {value} db,af_bella,8,0.875,bm_george,5,1.0,-0.125,0.125
+SET_GAIN,put {value} decibels on input {channel},af_bella,7,0.2857142857142857,bm_george,6,0.16666666666666666,0.11904761904761904,0.11904761904761904
+SET_GAIN,please change channel {channel} to {value} db,af_bella,10,0.4,bm_george,7,0.2857142857142857,0.11428571428571432,0.11428571428571432
+SET_THRESHOLD,put channel {channel} threshold at {value} db,af_bella,9,0.0,bm_george,9,0.1111111111111111,-0.1111111111111111,0.1111111111111111
+ADJUST_GAIN,add {value} decibels on input {channel},af_bella,4,0.25,bm_george,7,0.14285714285714285,0.10714285714285715,0.10714285714285715
+ADJUST_GAIN,could you move channel {channel} up by {value} db,af_bella,5,0.4,bm_george,4,0.5,-0.09999999999999998,0.09999999999999998
+ADJUST_GAIN,add {value} db from channel {channel},af_bella,7,0.5714285714285714,bm_george,3,0.6666666666666666,-0.09523809523809523,0.09523809523809523
+SET_GAIN,give channel {channel} {value} db,af_bella,8,0.75,bm_george,3,0.6666666666666666,0.08333333333333337,0.08333333333333337
+SET_GAIN,give channel {channel} {value} decibels,af_bella,8,0.75,bm_george,9,0.6666666666666666,0.08333333333333337,0.08333333333333337
+SET_FILTER,the filter on channel {channel} needs to be {filter_type} at {frequency},af_bella,20,0.05,bm_george,15,0.13333333333333333,-0.08333333333333333,0.08333333333333333
+DISABLE_FEATURE,please disable {feature} on input {channel},af_bella,13,0.6153846153846154,bm_george,13,0.6923076923076923,-0.07692307692307687,0.07692307692307687
+SET_THRESHOLD,please set channel {channel} {feature} threshold at {value} db,af_bella,5,0.8,bm_george,8,0.875,-0.07499999999999996,0.07499999999999996
+SET_FILTER,can you configure channel {channel} with a {frequency} {filter_type} filter,af_bella,14,0.07142857142857142,bm_george,18,0.0,0.07142857142857142,0.07142857142857142
+SET_GAIN,please change channel {channel} to {value} decibels,af_bella,9,0.1111111111111111,bm_george,6,0.16666666666666666,-0.05555555555555555,0.05555555555555555
+ADJUST_GAIN,channel {channel} gain needs to move down by {number} decibels,af_bella,6,0.0,bm_george,4,0.0,0.0,0.0
+ADJUST_GAIN,channel {channel} gain needs to move up by {value} decibels,af_bella,6,0.0,bm_george,5,0.0,0.0,0.0
+ADJUST_GAIN,raise input {channel} {number} decibels,af_bella,7,1.0,bm_george,4,1.0,0.0,0.0
+ADJUST_GAIN,raise input {channel} {value} decibels,af_bella,3,1.0,bm_george,2,1.0,0.0,0.0
+ADJUST_GAIN,reduce input {channel} {value} decibels,af_bella,2,1.0,bm_george,6,1.0,0.0,0.0
+ADJUST_GAIN,take off {number} decibels on input {channel},af_bella,4,0.0,bm_george,4,0.0,0.0,0.0
+DISABLE_FEATURE,input {channel} should have {feature} disabled,af_bella,14,0.0,bm_george,14,0.0,0.0,0.0
+DISABLE_FEATURE,would you turn off {feature} for input {channel},af_bella,3,0.0,bm_george,4,0.0,0.0,0.0
+DISABLE_FILTER,channel {channel} no longer needs filtering,af_bella,3,0.0,bm_george,3,0.0,0.0,0.0
+DISABLE_FILTER,drop the {filter_type} filter from input {channel},af_bella,10,0.0,bm_george,14,0.0,0.0,0.0
+DISABLE_FILTER,input {channel} should have the {filter_type} filter disabled,af_bella,10,0.0,bm_george,16,0.0,0.0,0.0
+DISABLE_FILTER,take filtering off channel {channel},af_bella,2,0.0,bm_george,6,0.0,0.0,0.0
+ENABLE_FEATURE,can you turn on {feature} for input {channel},af_bella,4,0.0,bm_george,6,0.0,0.0,0.0
+ENABLE_FEATURE,input {channel} should have {feature} running,af_bella,16,0.0,bm_george,12,0.0,0.0,0.0
+ENABLE_FEATURE,please activate {feature},af_bella,2,0.0,bm_george,2,0.0,0.0,0.0
+ENABLE_FEATURE,would you turn on {feature} for input {channel},af_bella,9,0.0,bm_george,4,0.0,0.0,0.0
+QUERY_STATUS,i need to know channel {channel} current configuration,af_bella,2,0.0,bm_george,3,0.0,0.0,0.0
+QUERY_STATUS,i need to know channel {channel} filter,af_bella,2,0.0,bm_george,2,0.0,0.0,0.0
+QUERY_STATUS,i need to know channel {channel} gain setting,af_bella,2,0.0,bm_george,3,0.0,0.0,0.0
+QUERY_STATUS,please show the current configuration on channel {channel},af_bella,2,0.0,bm_george,2,0.0,0.0,0.0
+QUERY_STATUS,please show the feature status on channel {channel},af_bella,2,0.0,bm_george,2,0.0,0.0,0.0
+QUERY_STATUS,please show the gain setting on channel {channel},af_bella,2,0.0,bm_george,4,0.0,0.0,0.0
+QUERY_STATUS,please show the processing feature status on channel {channel},af_bella,2,0.0,bm_george,3,0.0,0.0,0.0
+QUERY_STATUS,show channel {channel} all settings,af_bella,2,0.0,bm_george,2,0.0,0.0,0.0
+QUERY_STATUS,show channel {channel} current configuration,af_bella,2,0.0,bm_george,2,0.0,0.0,0.0
+QUERY_STATUS,show channel {channel} feature status,af_bella,3,0.0,bm_george,2,0.0,0.0,0.0
+QUERY_STATUS,show channel {channel} filter,af_bella,2,0.0,bm_george,2,0.0,0.0,0.0
+QUERY_STATUS,what's channel {channel} set to for all settings,af_bella,3,0.0,bm_george,2,0.0,0.0,0.0
+QUERY_STATUS,what's channel {channel} set to for current configuration,af_bella,2,0.0,bm_george,3,0.0,0.0,0.0
+QUERY_STATUS,what's channel {channel} set to for power mode,af_bella,2,0.0,bm_george,2,0.0,0.0,0.0
+QUERY_STATUS,what's channel {channel} set to for processing feature status,af_bella,2,0.0,bm_george,2,0.0,0.0,0.0
+RESET_CONFIGURATION,can you clear channel {channel} settings,af_bella,2,0.0,bm_george,4,0.0,0.0,0.0
+RESET_CONFIGURATION,channel {channel} should go back to its defaults,af_bella,3,0.0,bm_george,2,0.0,0.0,0.0
+RESET_CONFIGURATION,could you clear channel {channel} settings,af_bella,3,0.0,bm_george,2,0.0,0.0,0.0
+RESET_CONFIGURATION,put channel {channel} back to default,af_bella,2,0.0,bm_george,2,0.0,0.0,0.0
+RESET_CONFIGURATION,put the original settings back on channel {channel},af_bella,2,0.0,bm_george,3,0.0,0.0,0.0
+RESET_CONFIGURATION,reset the configuration on channel {channel},af_bella,2,0.0,bm_george,2,0.0,0.0,0.0
+SET_FILTER,could you configure channel {channel} with a {frequency} {filter_type} filter,af_bella,15,0.0,bm_george,18,0.0,0.0,0.0
+SET_FILTER,would you configure channel {channel} with a {frequency} {filter_type} filter,af_bella,17,0.0,bm_george,8,0.0,0.0,0.0
+SET_GAIN,configure input {channel} gain at {value} db,af_bella,8,0.5,bm_george,8,0.5,0.0,0.0
+SET_GAIN,set the gain for channel {channel} at {value} decibels,af_bella,4,0.0,bm_george,9,0.0,0.0,0.0
+SET_GAIN,the gain for channel {channel} should be {value} decibels,af_bella,6,0.0,bm_george,5,0.0,0.0,0.0
+SET_GAIN,would you put input {channel} at {value} db,af_bella,3,1.0,bm_george,7,1.0,0.0,0.0
+SET_THRESHOLD,channel {channel} should have a {feature} threshold at minus eighteen db,af_bella,3,1.0,bm_george,3,1.0,0.0,0.0
+SET_THRESHOLD,channel {channel} should have a {feature} threshold at minus twenty four db,af_bella,2,1.0,bm_george,2,1.0,0.0,0.0
+SET_THRESHOLD,channel {channel} should have a {feature} threshold at {value} decibels,af_bella,8,1.0,bm_george,6,1.0,0.0,0.0
+SET_THRESHOLD,configure channel {channel} {feature} threshold at {value} decibels,af_bella,6,1.0,bm_george,11,1.0,0.0,0.0
+SET_THRESHOLD,could you change channel {channel} {feature} threshold to {value} db,af_bella,2,1.0,bm_george,4,1.0,0.0,0.0
+SET_THRESHOLD,could you change channel {channel} {feature} threshold to {value} decibels,af_bella,5,1.0,bm_george,5,1.0,0.0,0.0
+SET_THRESHOLD,please set channel {channel} {feature} threshold at {value} decibels,af_bella,11,1.0,bm_george,10,1.0,0.0,0.0
+SET_THRESHOLD,would you change channel {channel} {feature} threshold to {value} decibels,af_bella,4,1.0,bm_george,2,1.0,0.0,0.0

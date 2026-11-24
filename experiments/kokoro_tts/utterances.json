@@ -1,0 +1,102 @@
+[
+  {
+    "id": "u01",
+    "category": "gain_symbol_db",
+    "text": "Set channel two gain to -6 dB."
+  },
+  {
+    "id": "u02",
+    "category": "gain_spoken_db",
+    "text": "Set channel two gain to minus six decibels."
+  },
+  {
+    "id": "u03",
+    "category": "gain_positive",
+    "text": "Set channel three gain to positive nine decibels."
+  },
+  {
+    "id": "u04",
+    "category": "adjust_gain",
+    "text": "Turn channel one down by three dB."
+  },
+  {
+    "id": "u05",
+    "category": "adjust_gain_long",
+    "text": "Please increase input four by twelve decibels."
+  },
+  {
+    "id": "u06",
+    "category": "hz_numeric",
+    "text": "Set a 120 Hz high-pass filter on channel three."
+  },
+  {
+    "id": "u07",
+    "category": "hz_spoken",
+    "text": "Set a one hundred twenty hertz high-pass filter on channel three."
+  },
+  {
+    "id": "u08",
+    "category": "khz_numeric",
+    "text": "Set the low-pass filter on channel two to 8 kHz."
+  },
+  {
+    "id": "u09",
+    "category": "khz_spoken",
+    "text": "Set the low-pass filter on channel two to eight kilohertz."
+  },
+  {
+    "id": "u10",
+    "category": "agc_acronym",
+    "text": "Enable AGC on channel one."
+  },
+  {
+    "id": "u11",
+    "category": "agc_expanded",
+    "text": "Enable automatic gain control on channel one."
+  },
+  {
+    "id": "u12",
+    "category": "feature",
+    "text": "Please turn on noise reduction."
+  },
+  {
+    "id": "u13",
+    "category": "threshold",
+    "text": "Set the compressor threshold to -18 dB."
+  },
+  {
+    "id": "u14",
+    "category": "power_mode",
+    "text": "Switch the device to low power mode."
+  },
+  {
+    "id": "u15",
+    "category": "query",
+    "text": "What is the gain setting on channel four?"
+  },
+  {
+    "id": "u16",
+    "category": "reset",
+    "text": "Please restore the audio settings to defaults."
+  },
+  {
+    "id": "u17",
+    "category": "short_command",
+    "text": "Turn AGC off."
+  },
+  {
+    "id": "u18",
+    "category": "long_command",
+    "text": "Could you configure input three with a high-pass filter at four hundred hertz?"
+  },
+  {
+    "id": "u19",
+    "category": "unknown_short",
+    "text": "What time is it?"
+  },
+  {
+    "id": "u20",
+    "category": "unknown_long",
+    "text": "Please show me tomorrow's appointments and open the calendar."
+  }
+]

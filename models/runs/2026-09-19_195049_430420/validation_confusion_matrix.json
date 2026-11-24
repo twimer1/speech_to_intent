@@ -1,0 +1,235 @@
+{
+  "run_tracking_version": 1,
+  "epoch": 8,
+  "selection_metric": "validation_total_loss",
+  "validation_total_loss": 12.468473211119447,
+  "overall_intent_accuracy": 0.4184200079396586,
+  "row_definition": "true_intent",
+  "column_definition": "predicted_intent",
+  "intent_names": [
+    "SET_GAIN",
+    "ADJUST_GAIN",
+    "SET_FILTER",
+    "DISABLE_FILTER",
+    "ENABLE_FEATURE",
+    "DISABLE_FEATURE",
+    "SET_THRESHOLD",
+    "SET_POWER_MODE",
+    "QUERY_STATUS",
+    "RESET_CONFIGURATION",
+    "UNKNOWN"
+  ],
+  "matrix": [
+    [
+      157,
+      237,
+      20,
+      5,
+      17,
+      0,
+      0,
+      0,
+      13,
+      1,
+      0
+    ],
+    [
+      135,
+      261,
+      0,
+      0,
+      18,
+      2,
+      0,
+      0,
+      33,
+      0,
+      1
+    ],
+    [
+      66,
+      40,
+      276,
+      22,
+      20,
+      4,
+      15,
+      0,
+      5,
+      2,
+      0
+    ],
+    [
+      23,
+      32,
+      0,
+      23,
+      51,
+      0,
+      0,
+      0,
+      20,
+      0,
+      3
+    ],
+    [
+      5,
+      49,
+      1,
+      6,
+      72,
+      2,
+      0,
+      1,
+      15,
+      0,
+      9
+    ],
+    [
+      15,
+      40,
+      2,
+      8,
+      68,
+      2,
+      0,
+      0,
+      14,
+      0,
+      11
+    ],
+    [
+      36,
+      12,
+      27,
+      5,
+      4,
+      0,
+      166,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      10,
+      33,
+      1,
+      0,
+      7,
+      0,
+      0,
+      0,
+      8,
+      2,
+      9
+    ],
+    [
+      45,
+      50,
+      5,
+      4,
+      34,
+      1,
+      0,
+      1,
+      31,
+      1,
+      28
+    ],
+    [
+      14,
+      41,
+      3,
+      0,
+      5,
+      1,
+      2,
+      0,
+      6,
+      3,
+      5
+    ],
+    [
+      2,
+      19,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      5,
+      3,
+      63
+    ]
+  ],
+  "per_intent_accuracy": [
+    {
+      "intent": "SET_GAIN",
+      "correct": 157,
+      "total": 450,
+      "accuracy": 0.3488888888888889
+    },
+    {
+      "intent": "ADJUST_GAIN",
+      "correct": 261,
+      "total": 450,
+      "accuracy": 0.58
+    },
+    {
+      "intent": "SET_FILTER",
+      "correct": 276,
+      "total": 450,
+      "accuracy": 0.6133333333333333
+    },
+    {
+      "intent": "DISABLE_FILTER",
+      "correct": 23,
+      "total": 152,
+      "accuracy": 0.1513157894736842
+    },
+    {
+      "intent": "ENABLE_FEATURE",
+      "correct": 72,
+      "total": 160,
+      "accuracy": 0.45
+    },
+    {
+      "intent": "DISABLE_FEATURE",
+      "correct": 2,
+      "total": 160,
+      "accuracy": 0.0125
+    },
+    {
+      "intent": "SET_THRESHOLD",
+      "correct": 166,
+      "total": 250,
+      "accuracy": 0.664
+    },
+    {
+      "intent": "SET_POWER_MODE",
+      "correct": 0,
+      "total": 70,
+      "accuracy": 0.0
+    },
+    {
+      "intent": "QUERY_STATUS",
+      "correct": 31,
+      "total": 200,
+      "accuracy": 0.155
+    },
+    {
+      "intent": "RESET_CONFIGURATION",
+      "correct": 3,
+      "total": 80,
+      "accuracy": 0.0375
+    },
+    {
+      "intent": "UNKNOWN",
+      "correct": 63,
+      "total": 97,
+      "accuracy": 0.6494845360824743
+    }
+  ]
+}

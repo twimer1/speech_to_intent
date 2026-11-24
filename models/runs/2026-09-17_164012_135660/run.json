@@ -1,0 +1,36 @@
+{
+  "run_tracking_version": 1,
+  "run_id": "2026-09-17_164012_135660",
+  "random_seed": 12345,
+  "model": {
+    "feature_dim": 40,
+    "d_model": 64,
+    "num_heads": 4,
+    "ffn_dim": 128,
+    "num_layers": 2,
+    "max_position_length": 162
+  },
+  "training": {
+    "batch_size": 16,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "requested_epochs": 10
+  },
+  "dataset": {
+    "train_manifest": "data/speech/manifests/train.jsonl",
+    "validation_manifest": "data/speech/manifests/validation.jsonl",
+    "train_samples": 4984,
+    "validation_samples": 2519,
+    "train_manifest_sha256": "a7296693a1f80160cc3ca5e5466de7d9e8081efff9578b67cad3a8f194f44cb3",
+    "validation_manifest_sha256": "ec3f7e6822cc89b5101339be4bd0c809ba93ee876519365faa085acde7d830eb"
+  },
+  "preprocessing": {
+    "normalization_file": "data/preprocessing/v1_normalization.json",
+    "normalization_sha256": "38dd0723d6ef106af2531329dcae598849430ed8cef6724f9bf72cc103c74283"
+  },
+  "resume": {
+    "resumed": false,
+    "checkpoint": null
+  }
+}

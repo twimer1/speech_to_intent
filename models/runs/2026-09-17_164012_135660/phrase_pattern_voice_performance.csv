@@ -1,0 +1,783 @@
+intent,phrase_pattern,voice,samples,correct,accuracy,mean_confidence,top_error_prediction,top_error_count
+ADJUST_GAIN,add nine db from channel {channel},af_bella,3,2,0.6666666666666666,0.4216635525226593,ENABLE_FEATURE,1
+ADJUST_GAIN,add nine db from channel {channel},bm_george,1,0,0.0,0.35962387919425964,DISABLE_FILTER,1
+ADJUST_GAIN,add six db from channel {channel},bm_george,1,1,1.0,0.19399328529834747,,0
+ADJUST_GAIN,add three db from channel {channel},af_bella,1,0,0.0,0.3325421214103699,ENABLE_FEATURE,1
+ADJUST_GAIN,add three db from channel {channel},bm_george,1,0,0.0,0.2784688472747803,DISABLE_FILTER,1
+ADJUST_GAIN,add twelve db from channel {channel},af_bella,1,0,0.0,0.28173038363456726,ENABLE_FEATURE,1
+ADJUST_GAIN,add twelve db from channel {channel},bm_george,2,0,0.0,0.31067146360874176,SET_FILTER,1
+ADJUST_GAIN,add {number} decibels on input {channel},af_bella,7,4,0.5714285714285714,0.2874801882675716,DISABLE_FEATURE,2
+ADJUST_GAIN,add {number} decibels on input {channel},bm_george,9,3,0.3333333333333333,0.37011997401714325,DISABLE_FILTER,6
+ADJUST_GAIN,add {value} db from channel {channel},af_bella,7,4,0.5714285714285714,0.412247040442058,ENABLE_FEATURE,2
+ADJUST_GAIN,add {value} db from channel {channel},bm_george,3,2,0.6666666666666666,0.40064751108487445,DISABLE_FILTER,1
+ADJUST_GAIN,add {value} decibels on input {channel},af_bella,4,1,0.25,0.27003999799489975,DISABLE_FEATURE,2
+ADJUST_GAIN,add {value} decibels on input {channel},bm_george,7,1,0.14285714285714285,0.3694238215684891,DISABLE_FILTER,5
+ADJUST_GAIN,adjust channel {channel} down by nine db,af_bella,2,2,1.0,0.6921484768390656,,0
+ADJUST_GAIN,adjust channel {channel} down by six db,af_bella,1,0,0.0,0.5959358215332031,SET_GAIN,1
+ADJUST_GAIN,adjust channel {channel} down by six db,bm_george,2,1,0.5,0.5301854610443115,SET_GAIN,1
+ADJUST_GAIN,adjust channel {channel} down by three db,af_bella,1,1,1.0,0.5675079226493835,,0
+ADJUST_GAIN,adjust channel {channel} down by {value} db,af_bella,3,3,1.0,0.5943013230959574,,0
+ADJUST_GAIN,adjust channel {channel} down by {value} db,bm_george,1,1,1.0,0.49996882677078247,,0
+ADJUST_GAIN,adjust channel {channel} up by nine db,bm_george,2,0,0.0,0.6198275685310364,SET_GAIN,2
+ADJUST_GAIN,adjust channel {channel} up by six db,af_bella,1,0,0.0,0.5031226873397827,SET_GAIN,1
+ADJUST_GAIN,adjust channel {channel} up by three db,af_bella,1,1,1.0,0.7338271737098694,,0
+ADJUST_GAIN,adjust channel {channel} up by twelve db,af_bella,1,1,1.0,0.6603665351867676,,0
+ADJUST_GAIN,adjust channel {channel} up by {value} db,af_bella,3,2,0.6666666666666666,0.623169461886088,SET_GAIN,1
+ADJUST_GAIN,adjust channel {channel} up by {value} db,bm_george,2,0,0.0,0.6288028061389923,SET_GAIN,2
+ADJUST_GAIN,can you move channel {channel} down by nine db,af_bella,2,2,1.0,0.6643640398979187,,0
+ADJUST_GAIN,can you move channel {channel} down by three db,af_bella,2,2,1.0,0.5146527290344238,,0
+ADJUST_GAIN,can you move channel {channel} down by three db,bm_george,1,0,0.0,0.3554682433605194,SET_GAIN,1
+ADJUST_GAIN,can you move channel {channel} down by twelve db,af_bella,2,2,1.0,0.5179324299097061,,0
+ADJUST_GAIN,can you move channel {channel} down by {value} db,af_bella,4,4,1.0,0.5839467570185661,,0
+ADJUST_GAIN,can you move channel {channel} down by {value} db,bm_george,3,1,0.3333333333333333,0.4545258382956187,SET_FILTER,2
+ADJUST_GAIN,can you move channel {channel} up by nine db,bm_george,1,0,0.0,0.575310468673706,SET_GAIN,1
+ADJUST_GAIN,can you move channel {channel} up by six db,af_bella,1,0,0.0,0.6264453530311584,SET_GAIN,1
+ADJUST_GAIN,can you move channel {channel} up by three db,af_bella,1,1,1.0,0.7447112798690796,,0
+ADJUST_GAIN,can you move channel {channel} up by three db,bm_george,2,1,0.5,0.45346499979496,SET_GAIN,1
+ADJUST_GAIN,can you move channel {channel} up by twelve db,bm_george,1,0,0.0,0.5809641480445862,SET_GAIN,1
+ADJUST_GAIN,can you move channel {channel} up by {value} db,af_bella,4,2,0.5,0.6383558213710785,SET_GAIN,2
+ADJUST_GAIN,can you move channel {channel} up by {value} db,bm_george,6,2,0.3333333333333333,0.5249824027220408,SET_GAIN,4
+ADJUST_GAIN,channel {channel} gain needs to move down by {number} decibels,af_bella,6,0,0.0,0.41183563073476154,SET_FILTER,6
+ADJUST_GAIN,channel {channel} gain needs to move down by {number} decibels,bm_george,4,0,0.0,0.5669988766312599,SET_THRESHOLD,3
+ADJUST_GAIN,channel {channel} gain needs to move down by {value} decibels,af_bella,6,2,0.3333333333333333,0.4029145936171214,SET_FILTER,3
+ADJUST_GAIN,channel {channel} gain needs to move down by {value} decibels,bm_george,5,0,0.0,0.47448390126228335,SET_THRESHOLD,4
+ADJUST_GAIN,channel {channel} gain needs to move up by {number} decibels,af_bella,6,2,0.3333333333333333,0.44327479104201,SET_FILTER,4
+ADJUST_GAIN,channel {channel} gain needs to move up by {number} decibels,bm_george,9,0,0.0,0.45058122939533657,SET_FILTER,5
+ADJUST_GAIN,channel {channel} gain needs to move up by {value} decibels,af_bella,6,0,0.0,0.5070094664891561,SET_FILTER,6
+ADJUST_GAIN,channel {channel} gain needs to move up by {value} decibels,bm_george,5,0,0.0,0.4467580258846283,SET_THRESHOLD,3
+ADJUST_GAIN,could you move channel {channel} down by nine db,af_bella,1,0,0.0,0.477206289768219,SET_GAIN,1
+ADJUST_GAIN,could you move channel {channel} down by nine db,bm_george,2,2,1.0,0.534751683473587,,0
+ADJUST_GAIN,could you move channel {channel} down by six db,af_bella,1,0,0.0,0.7330458760261536,SET_GAIN,1
+ADJUST_GAIN,could you move channel {channel} down by three db,bm_george,1,1,1.0,0.4126867651939392,,0
+ADJUST_GAIN,could you move channel {channel} down by twelve db,af_bella,1,0,0.0,0.632971465587616,SET_GAIN,1
+ADJUST_GAIN,could you move channel {channel} down by twelve db,bm_george,1,1,1.0,0.34897780418395996,,0
+ADJUST_GAIN,could you move channel {channel} down by {value} db,af_bella,3,0,0.0,0.6663445830345154,SET_GAIN,3
+ADJUST_GAIN,could you move channel {channel} down by {value} db,bm_george,1,1,1.0,0.6752042174339294,,0
+ADJUST_GAIN,could you move channel {channel} up by nine db,af_bella,1,1,1.0,0.5208601951599121,,0
+ADJUST_GAIN,could you move channel {channel} up by nine db,bm_george,3,2,0.6666666666666666,0.5093100766340891,SET_GAIN,1
+ADJUST_GAIN,could you move channel {channel} up by six db,af_bella,1,0,0.0,0.4517708122730255,SET_GAIN,1
+ADJUST_GAIN,could you move channel {channel} up by six db,bm_george,1,0,0.0,0.7326290607452393,SET_GAIN,1
+ADJUST_GAIN,could you move channel {channel} up by three db,af_bella,1,0,0.0,0.5346069931983948,SET_GAIN,1
+ADJUST_GAIN,could you move channel {channel} up by three db,bm_george,2,0,0.0,0.5384803116321564,SET_GAIN,2
+ADJUST_GAIN,could you move channel {channel} up by twelve db,bm_george,1,1,1.0,0.5142345428466797,,0
+ADJUST_GAIN,could you move channel {channel} up by {value} db,af_bella,5,2,0.4,0.5283437490463256,SET_GAIN,3
+ADJUST_GAIN,could you move channel {channel} up by {value} db,bm_george,4,2,0.5,0.5635960400104523,SET_GAIN,2
+ADJUST_GAIN,decrease input {channel} {number} decibels,af_bella,8,8,1.0,0.6007412448525429,,0
+ADJUST_GAIN,decrease input {channel} {number} decibels,bm_george,2,1,0.5,0.6505420207977295,SET_GAIN,1
+ADJUST_GAIN,decrease input {channel} {value} decibels,af_bella,3,3,1.0,0.5441286365191141,,0
+ADJUST_GAIN,decrease input {channel} {value} decibels,bm_george,5,3,0.6,0.583166378736496,SET_GAIN,2
+ADJUST_GAIN,increase input {channel} {number} decibels,af_bella,3,3,1.0,0.624079426129659,,0
+ADJUST_GAIN,increase input {channel} {number} decibels,bm_george,3,2,0.6666666666666666,0.5815653105576833,SET_GAIN,1
+ADJUST_GAIN,increase input {channel} {value} decibels,af_bella,5,5,1.0,0.6115065693855286,,0
+ADJUST_GAIN,increase input {channel} {value} decibels,bm_george,3,2,0.6666666666666666,0.6715181867281595,SET_GAIN,1
+ADJUST_GAIN,input {channel} gain should move down by nine db,bm_george,1,1,1.0,0.3604878783226013,,0
+ADJUST_GAIN,input {channel} gain should move down by six db,af_bella,2,0,0.0,0.7225451767444611,SET_GAIN,2
+ADJUST_GAIN,input {channel} gain should move down by six db,bm_george,1,0,0.0,0.4208066463470459,SET_FILTER,1
+ADJUST_GAIN,input {channel} gain should move down by three db,af_bella,1,1,1.0,0.4574418365955353,,0
+ADJUST_GAIN,input {channel} gain should move down by three db,bm_george,1,0,0.0,0.5903526544570923,SET_FILTER,1
+ADJUST_GAIN,input {channel} gain should move down by twelve db,af_bella,2,0,0.0,0.5228945016860962,SET_GAIN,2
+ADJUST_GAIN,input {channel} gain should move down by {value} db,af_bella,6,3,0.5,0.5281947155793508,SET_GAIN,3
+ADJUST_GAIN,input {channel} gain should move down by {value} db,bm_george,6,0,0.0,0.5293575376272202,SET_FILTER,6
+ADJUST_GAIN,input {channel} gain should move up by nine db,af_bella,1,0,0.0,0.5243529081344604,SET_GAIN,1
+ADJUST_GAIN,input {channel} gain should move up by nine db,bm_george,5,3,0.6,0.373930948972702,SET_FILTER,2
+ADJUST_GAIN,input {channel} gain should move up by six db,bm_george,1,1,1.0,0.37077564001083374,,0
+ADJUST_GAIN,input {channel} gain should move up by three db,bm_george,3,1,0.3333333333333333,0.4060121178627014,SET_GAIN,2
+ADJUST_GAIN,input {channel} gain should move up by twelve db,af_bella,1,0,0.0,0.7104031443595886,SET_GAIN,1
+ADJUST_GAIN,input {channel} gain should move up by {value} db,af_bella,6,4,0.6666666666666666,0.5398224294185638,SET_GAIN,2
+ADJUST_GAIN,input {channel} gain should move up by {value} db,bm_george,6,2,0.3333333333333333,0.41594404478867847,SET_FILTER,4
+ADJUST_GAIN,lower input {channel} {number} decibels,af_bella,3,0,0.0,0.5839274326960245,SET_GAIN,3
+ADJUST_GAIN,lower input {channel} {number} decibels,bm_george,1,0,0.0,0.5194892287254333,SET_GAIN,1
+ADJUST_GAIN,lower input {channel} {value} decibels,af_bella,3,1,0.3333333333333333,0.521913876136144,SET_GAIN,2
+ADJUST_GAIN,lower input {channel} {value} decibels,bm_george,2,0,0.0,0.6108063161373138,SET_GAIN,2
+ADJUST_GAIN,please adjust input {channel} down by nine db,af_bella,3,2,0.6666666666666666,0.447561909755071,SET_GAIN,1
+ADJUST_GAIN,please adjust input {channel} down by six db,bm_george,1,0,0.0,0.40487825870513916,SET_FILTER,1
+ADJUST_GAIN,please adjust input {channel} down by three db,bm_george,2,0,0.0,0.4930994361639023,SET_FILTER,2
+ADJUST_GAIN,please adjust input {channel} down by twelve db,af_bella,1,1,1.0,0.5717406272888184,,0
+ADJUST_GAIN,please adjust input {channel} down by twelve db,bm_george,1,0,0.0,0.6699008941650391,SET_FILTER,1
+ADJUST_GAIN,please adjust input {channel} down by {value} db,af_bella,4,4,1.0,0.5369297042489052,,0
+ADJUST_GAIN,please adjust input {channel} down by {value} db,bm_george,6,0,0.0,0.49339130024115246,SET_FILTER,5
+ADJUST_GAIN,please adjust input {channel} up by nine db,bm_george,1,0,0.0,0.6036213040351868,SET_FILTER,1
+ADJUST_GAIN,please adjust input {channel} up by six db,af_bella,1,0,0.0,0.6675796508789062,SET_GAIN,1
+ADJUST_GAIN,please adjust input {channel} up by three db,af_bella,1,1,1.0,0.3928869664669037,,0
+ADJUST_GAIN,please adjust input {channel} up by twelve db,bm_george,3,0,0.0,0.4482235213120778,SET_FILTER,2
+ADJUST_GAIN,please adjust input {channel} up by {value} db,af_bella,4,2,0.5,0.5859009325504303,SET_GAIN,2
+ADJUST_GAIN,please adjust input {channel} up by {value} db,bm_george,4,0,0.0,0.49718525260686874,SET_FILTER,3
+ADJUST_GAIN,please decrease channel {channel} {number} decibels,af_bella,3,3,1.0,0.48475751280784607,,0
+ADJUST_GAIN,please decrease channel {channel} {number} decibels,bm_george,3,2,0.6666666666666666,0.39141838749249774,SET_GAIN,1
+ADJUST_GAIN,please decrease channel {channel} {value} decibels,af_bella,2,1,0.5,0.45426490902900696,SET_GAIN,1
+ADJUST_GAIN,please decrease channel {channel} {value} decibels,bm_george,3,1,0.3333333333333333,0.4203270177046458,SET_GAIN,2
+ADJUST_GAIN,please increase channel {channel} {number} decibels,af_bella,2,2,1.0,0.6022506654262543,,0
+ADJUST_GAIN,please increase channel {channel} {number} decibels,bm_george,5,4,0.8,0.3201898902654648,SET_FILTER,1
+ADJUST_GAIN,please increase channel {channel} {value} decibels,af_bella,3,3,1.0,0.4347618321577708,,0
+ADJUST_GAIN,please increase channel {channel} {value} decibels,bm_george,1,1,1.0,0.2658599615097046,,0
+ADJUST_GAIN,please lower channel {channel} {number} decibels,bm_george,3,1,0.3333333333333333,0.5645601252714793,SET_GAIN,2
+ADJUST_GAIN,please lower channel {channel} {value} decibels,af_bella,6,4,0.6666666666666666,0.5548406740029653,SET_GAIN,2
+ADJUST_GAIN,please lower channel {channel} {value} decibels,bm_george,2,0,0.0,0.7195503413677216,SET_GAIN,2
+ADJUST_GAIN,please raise channel {channel} {number} decibels,af_bella,3,3,1.0,0.5114778578281403,,0
+ADJUST_GAIN,please raise channel {channel} {number} decibels,bm_george,3,2,0.6666666666666666,0.413480003674825,SET_GAIN,1
+ADJUST_GAIN,please raise channel {channel} {value} decibels,af_bella,5,5,1.0,0.46463879346847536,,0
+ADJUST_GAIN,please raise channel {channel} {value} decibels,bm_george,4,3,0.75,0.3410786911845207,SET_GAIN,1
+ADJUST_GAIN,please reduce channel {channel} {number} decibels,af_bella,2,1,0.5,0.479110911488533,SET_GAIN,1
+ADJUST_GAIN,please reduce channel {channel} {number} decibels,bm_george,4,1,0.25,0.23282117024064064,SET_FILTER,1
+ADJUST_GAIN,please reduce channel {channel} {value} decibels,af_bella,2,0,0.0,0.5114916115999222,SET_GAIN,2
+ADJUST_GAIN,please reduce channel {channel} {value} decibels,bm_george,2,1,0.5,0.379978284239769,SET_GAIN,1
+ADJUST_GAIN,raise input {channel} {number} decibels,af_bella,7,7,1.0,0.5162141876561301,,0
+ADJUST_GAIN,raise input {channel} {number} decibels,bm_george,4,4,1.0,0.5582275390625,,0
+ADJUST_GAIN,raise input {channel} {value} decibels,af_bella,3,3,1.0,0.5362816254297892,,0
+ADJUST_GAIN,raise input {channel} {value} decibels,bm_george,2,2,1.0,0.5151796787977219,,0
+ADJUST_GAIN,reduce input {channel} {number} decibels,af_bella,2,2,1.0,0.6057389676570892,,0
+ADJUST_GAIN,reduce input {channel} {number} decibels,bm_george,3,2,0.6666666666666666,0.5742058853308359,SET_GAIN,1
+ADJUST_GAIN,reduce input {channel} {value} decibels,af_bella,2,2,1.0,0.5905488729476929,,0
+ADJUST_GAIN,reduce input {channel} {value} decibels,bm_george,6,6,1.0,0.6940715213616689,,0
+ADJUST_GAIN,take off nine db from channel {channel},af_bella,1,1,1.0,0.5276591777801514,,0
+ADJUST_GAIN,take off nine db from channel {channel},bm_george,2,0,0.0,0.27971771359443665,SET_GAIN,2
+ADJUST_GAIN,take off six db from channel {channel},af_bella,2,1,0.5,0.26814354211091995,SET_POWER_MODE,1
+ADJUST_GAIN,take off six db from channel {channel},bm_george,3,0,0.0,0.33447495102882385,QUERY_STATUS,2
+ADJUST_GAIN,take off three db from channel {channel},af_bella,3,3,1.0,0.694073498249054,,0
+ADJUST_GAIN,take off three db from channel {channel},bm_george,1,0,0.0,0.4329182207584381,DISABLE_FILTER,1
+ADJUST_GAIN,take off twelve db from channel {channel},af_bella,2,2,1.0,0.4281919375061989,,0
+ADJUST_GAIN,take off twelve db from channel {channel},bm_george,1,0,0.0,0.283686101436615,DISABLE_FILTER,1
+ADJUST_GAIN,take off {number} decibels on input {channel},af_bella,4,0,0.0,0.22018764168024063,DISABLE_FEATURE,3
+ADJUST_GAIN,take off {number} decibels on input {channel},bm_george,4,0,0.0,0.34719111025333405,DISABLE_FILTER,4
+ADJUST_GAIN,take off {value} db from channel {channel},af_bella,4,4,1.0,0.3755928836762905,,0
+ADJUST_GAIN,take off {value} db from channel {channel},bm_george,5,0,0.0,0.3223999500274658,ENABLE_FEATURE,2
+ADJUST_GAIN,take off {value} decibels on input {channel},af_bella,6,4,0.6666666666666666,0.23591296623150507,DISABLE_FEATURE,2
+ADJUST_GAIN,take off {value} decibels on input {channel},bm_george,5,0,0.0,0.41135610938072203,DISABLE_FILTER,3
+ADJUST_GAIN,would you move channel {channel} down by six db,af_bella,1,0,0.0,0.596528947353363,SET_GAIN,1
+ADJUST_GAIN,would you move channel {channel} down by six db,bm_george,1,0,0.0,0.4359627962112427,SET_GAIN,1
+ADJUST_GAIN,would you move channel {channel} down by three db,af_bella,4,2,0.5,0.5730419009923935,SET_GAIN,2
+ADJUST_GAIN,would you move channel {channel} down by twelve db,af_bella,2,1,0.5,0.6163509488105774,SET_GAIN,1
+ADJUST_GAIN,would you move channel {channel} down by {value} db,af_bella,1,0,0.0,0.5956597924232483,SET_GAIN,1
+ADJUST_GAIN,would you move channel {channel} down by {value} db,bm_george,4,2,0.5,0.43390262871980667,SET_GAIN,1
+ADJUST_GAIN,would you move channel {channel} up by nine db,af_bella,3,3,1.0,0.6051445404688517,,0
+ADJUST_GAIN,would you move channel {channel} up by six db,af_bella,1,0,0.0,0.6588356494903564,SET_GAIN,1
+ADJUST_GAIN,would you move channel {channel} up by three db,af_bella,3,3,1.0,0.5308474401632944,,0
+ADJUST_GAIN,would you move channel {channel} up by three db,bm_george,1,1,1.0,0.5647687315940857,,0
+ADJUST_GAIN,would you move channel {channel} up by twelve db,af_bella,2,1,0.5,0.5672274231910706,SET_GAIN,1
+ADJUST_GAIN,would you move channel {channel} up by twelve db,bm_george,1,1,1.0,0.5516138076782227,,0
+ADJUST_GAIN,would you move channel {channel} up by {value} db,af_bella,4,4,1.0,0.5688518732786179,,0
+ADJUST_GAIN,would you move channel {channel} up by {value} db,bm_george,2,1,0.5,0.5225281119346619,SET_GAIN,1
+DISABLE_FEATURE,can you turn off {feature} for input {channel},af_bella,6,2,0.3333333333333333,0.3960058142741521,DISABLE_FILTER,2
+DISABLE_FEATURE,can you turn off {feature} for input {channel},bm_george,5,0,0.0,0.4391562700271606,DISABLE_FILTER,4
+DISABLE_FEATURE,could you turn off {feature} for input {channel},af_bella,8,5,0.625,0.2988485973328352,DISABLE_FILTER,2
+DISABLE_FEATURE,could you turn off {feature} for input {channel},bm_george,6,3,0.5,0.4195985247691472,SET_FILTER,1
+DISABLE_FEATURE,disable {feature} for input {channel},af_bella,10,5,0.5,0.31085660457611086,ENABLE_FEATURE,4
+DISABLE_FEATURE,disable {feature} for input {channel},bm_george,17,4,0.23529411764705882,0.4849217165918911,DISABLE_FILTER,5
+DISABLE_FEATURE,input {channel} should have {feature} disabled,af_bella,14,0,0.0,0.5943554426942553,SET_GAIN,10
+DISABLE_FEATURE,input {channel} should have {feature} disabled,bm_george,14,0,0.0,0.4446968159505299,SET_FILTER,8
+DISABLE_FEATURE,please deactivate {feature},af_bella,4,0,0.0,0.33060422539711,ADJUST_GAIN,2
+DISABLE_FEATURE,please deactivate {feature},bm_george,2,1,0.5,0.36906035244464874,DISABLE_FILTER,1
+DISABLE_FEATURE,please disable {feature} on input {channel},af_bella,13,8,0.6153846153846154,0.43387791285148036,SET_FILTER,4
+DISABLE_FEATURE,please disable {feature} on input {channel},bm_george,13,9,0.6923076923076923,0.41584938076826244,SET_FILTER,4
+DISABLE_FEATURE,shut {feature} down,af_bella,1,0,0.0,0.7245582342147827,UNKNOWN,1
+DISABLE_FEATURE,shut {feature} down,bm_george,2,0,0.0,0.2941688448190689,ADJUST_GAIN,1
+DISABLE_FEATURE,switch off {feature} for input {channel},af_bella,10,6,0.6,0.3286414623260498,ENABLE_FEATURE,2
+DISABLE_FEATURE,switch off {feature} for input {channel},bm_george,19,5,0.2631578947368421,0.3323893468630941,ENABLE_FEATURE,8
+DISABLE_FEATURE,turn {feature} off,af_bella,4,0,0.0,0.6562232077121735,UNKNOWN,4
+DISABLE_FEATURE,turn {feature} off,bm_george,1,0,0.0,0.29411420226097107,QUERY_STATUS,1
+DISABLE_FEATURE,would you turn off {feature} for input {channel},af_bella,3,0,0.0,0.4708061069250107,DISABLE_FILTER,2
+DISABLE_FEATURE,would you turn off {feature} for input {channel},bm_george,4,0,0.0,0.46465595811605453,SET_GAIN,2
+DISABLE_FEATURE,{feature} needs to be off,af_bella,3,0,0.0,0.469617838660876,UNKNOWN,2
+DISABLE_FEATURE,{feature} needs to be off,bm_george,1,0,0.0,0.5295370221138,SET_GAIN,1
+DISABLE_FILTER,can you turn off filtering for channel {channel},af_bella,4,1,0.25,0.2963792644441128,ADJUST_GAIN,2
+DISABLE_FILTER,can you turn off filtering for channel {channel},bm_george,4,0,0.0,0.4266222268342972,SET_GAIN,3
+DISABLE_FILTER,channel {channel} no longer needs filtering,af_bella,3,0,0.0,0.3742314676443736,SET_GAIN,2
+DISABLE_FILTER,channel {channel} no longer needs filtering,bm_george,3,0,0.0,0.7159867485364279,SET_GAIN,3
+DISABLE_FILTER,could you turn off filtering for channel {channel},af_bella,2,2,1.0,0.31194597482681274,,0
+DISABLE_FILTER,could you turn off filtering for channel {channel},bm_george,6,0,0.0,0.4382050335407257,SET_GAIN,4
+DISABLE_FILTER,disable filtering for channel {channel},af_bella,4,0,0.0,0.182359267026186,ENABLE_FEATURE,4
+DISABLE_FILTER,disable filtering for channel {channel},bm_george,2,1,0.5,0.38257528841495514,SET_GAIN,1
+DISABLE_FILTER,drop the {filter_type} filter from input {channel},af_bella,10,0,0.0,0.3238144427537918,ENABLE_FEATURE,6
+DISABLE_FILTER,drop the {filter_type} filter from input {channel},bm_george,14,0,0.0,0.31944157289607183,QUERY_STATUS,8
+DISABLE_FILTER,input {channel} should have the {filter_type} filter disabled,af_bella,10,0,0.0,0.4167341411113739,SET_GAIN,7
+DISABLE_FILTER,input {channel} should have the {filter_type} filter disabled,bm_george,16,0,0.0,0.5136763043701649,ADJUST_GAIN,12
+DISABLE_FILTER,please disable filtering on input {channel},af_bella,4,0,0.0,0.2656259983778,DISABLE_FEATURE,3
+DISABLE_FILTER,please disable filtering on input {channel},bm_george,2,1,0.5,0.33362357318401337,DISABLE_FEATURE,1
+DISABLE_FILTER,please turn off the {filter_type} filter on channel {channel},af_bella,13,12,0.9230769230769231,0.46490566776348996,DISABLE_FEATURE,1
+DISABLE_FILTER,please turn off the {filter_type} filter on channel {channel},bm_george,13,0,0.0,0.5262043063457196,SET_FILTER,13
+DISABLE_FILTER,remove the {filter_type} filter from input {channel},af_bella,15,5,0.3333333333333333,0.35933404564857485,DISABLE_FEATURE,6
+DISABLE_FILTER,remove the {filter_type} filter from input {channel},bm_george,11,0,0.0,0.26790734041820874,DISABLE_FEATURE,5
+DISABLE_FILTER,take filtering off channel {channel},af_bella,2,0,0.0,0.2485438883304596,QUERY_STATUS,1
+DISABLE_FILTER,take filtering off channel {channel},bm_george,6,0,0.0,0.5015411277612051,SET_GAIN,5
+DISABLE_FILTER,would you turn off filtering for channel {channel},af_bella,4,1,0.25,0.21574503183364868,ENABLE_FEATURE,3
+DISABLE_FILTER,would you turn off filtering for channel {channel},bm_george,4,0,0.0,0.3490404039621353,SET_FILTER,2
+ENABLE_FEATURE,can you turn on {feature} for input {channel},af_bella,4,0,0.0,0.41472960263490677,DISABLE_FILTER,2
+ENABLE_FEATURE,can you turn on {feature} for input {channel},bm_george,6,0,0.0,0.413571039835612,SET_GAIN,2
+ENABLE_FEATURE,could you turn on {feature} for input {channel},af_bella,5,0,0.0,0.4975405871868134,DISABLE_FILTER,4
+ENABLE_FEATURE,could you turn on {feature} for input {channel},bm_george,4,1,0.25,0.43410777300596237,SET_GAIN,1
+ENABLE_FEATURE,enable {feature} for input {channel},af_bella,15,11,0.7333333333333333,0.30352298518021903,SET_GAIN,2
+ENABLE_FEATURE,enable {feature} for input {channel},bm_george,12,2,0.16666666666666666,0.31628838429848355,SET_FILTER,5
+ENABLE_FEATURE,get {feature} going,af_bella,2,0,0.0,0.4198189526796341,UNKNOWN,2
+ENABLE_FEATURE,get {feature} going,bm_george,1,1,1.0,0.3146618604660034,,0
+ENABLE_FEATURE,input {channel} should have {feature} running,af_bella,16,0,0.0,0.4671964179724455,SET_GAIN,9
+ENABLE_FEATURE,input {channel} should have {feature} running,bm_george,12,0,0.0,0.5089391842484474,SET_GAIN,9
+ENABLE_FEATURE,please activate {feature},af_bella,2,0,0.0,0.2093079388141632,SET_POWER_MODE,1
+ENABLE_FEATURE,please activate {feature},bm_george,2,0,0.0,0.40951815247535706,SET_GAIN,2
+ENABLE_FEATURE,please enable {feature} on input {channel},af_bella,11,3,0.2727272727272727,0.35061145641587,DISABLE_FILTER,3
+ENABLE_FEATURE,please enable {feature} on input {channel},bm_george,17,0,0.0,0.3897187797462239,DISABLE_FEATURE,7
+ENABLE_FEATURE,switch on {feature} for input {channel},af_bella,16,10,0.625,0.3173060817644,DISABLE_FEATURE,5
+ENABLE_FEATURE,switch on {feature} for input {channel},bm_george,13,5,0.38461538461538464,0.40927358315541196,SET_GAIN,3
+ENABLE_FEATURE,turn {feature} on,af_bella,4,0,0.0,0.5405289754271507,UNKNOWN,3
+ENABLE_FEATURE,turn {feature} on,bm_george,1,0,0.0,0.3096728026866913,ADJUST_GAIN,1
+ENABLE_FEATURE,would you turn on {feature} for input {channel},af_bella,9,0,0.0,0.438203869594468,DISABLE_FILTER,6
+ENABLE_FEATURE,would you turn on {feature} for input {channel},bm_george,4,0,0.0,0.5894165486097336,SET_GAIN,2
+ENABLE_FEATURE,{feature} needs to be on,af_bella,1,0,0.0,0.22929753363132477,UNKNOWN,1
+ENABLE_FEATURE,{feature} needs to be on,bm_george,3,0,0.0,0.3964255452156067,ADJUST_GAIN,2
+QUERY_STATUS,can you report channel {channel} all settings,bm_george,3,0,0.0,0.512683759133021,SET_GAIN,2
+QUERY_STATUS,can you report channel {channel} current configuration,af_bella,2,0,0.0,0.6072709262371063,SET_GAIN,2
+QUERY_STATUS,can you report channel {channel} feature status,af_bella,1,0,0.0,0.6332930326461792,SET_GAIN,1
+QUERY_STATUS,can you report channel {channel} filter,af_bella,1,0,0.0,0.4556925892829895,SET_GAIN,1
+QUERY_STATUS,can you report channel {channel} filter setting,af_bella,1,0,0.0,0.5536772012710571,SET_GAIN,1
+QUERY_STATUS,can you report channel {channel} filter setting,bm_george,2,0,0.0,0.6591589152812958,SET_GAIN,2
+QUERY_STATUS,can you report channel {channel} gain,af_bella,1,1,1.0,0.29852768778800964,,0
+QUERY_STATUS,can you report channel {channel} gain setting,bm_george,1,0,0.0,0.6719591021537781,SET_GAIN,1
+QUERY_STATUS,can you report channel {channel} power mode,bm_george,2,0,0.0,0.4979056268930435,ADJUST_GAIN,2
+QUERY_STATUS,can you report channel {channel} processing feature status,af_bella,2,0,0.0,0.36976467072963715,ADJUST_GAIN,2
+QUERY_STATUS,can you report channel {channel} processing feature status,bm_george,1,0,0.0,0.3807314336299896,SET_FILTER,1
+QUERY_STATUS,could you report channel {channel} all settings,bm_george,2,0,0.0,0.5618410408496857,ADJUST_GAIN,1
+QUERY_STATUS,could you report channel {channel} current configuration,af_bella,1,0,0.0,0.3133145868778229,DISABLE_FILTER,1
+QUERY_STATUS,could you report channel {channel} feature status,af_bella,1,0,0.0,0.6453204154968262,SET_GAIN,1
+QUERY_STATUS,could you report channel {channel} filter,af_bella,1,0,0.0,0.2522798180580139,SET_GAIN,1
+QUERY_STATUS,could you report channel {channel} filter setting,bm_george,1,0,0.0,0.7139549255371094,SET_GAIN,1
+QUERY_STATUS,could you report channel {channel} gain setting,bm_george,1,0,0.0,0.6235008835792542,SET_GAIN,1
+QUERY_STATUS,could you report channel {channel} power mode,af_bella,1,0,0.0,0.28026679158210754,DISABLE_FILTER,1
+QUERY_STATUS,could you report channel {channel} power mode,bm_george,1,0,0.0,0.4438171684741974,SET_GAIN,1
+QUERY_STATUS,could you report channel {channel} processing feature status,af_bella,1,0,0.0,0.39329561591148376,ADJUST_GAIN,1
+QUERY_STATUS,i need to know channel {channel} all settings,af_bella,2,0,0.0,0.5040553063154221,SET_GAIN,2
+QUERY_STATUS,i need to know channel {channel} current configuration,af_bella,2,0,0.0,0.3940262347459793,SET_GAIN,1
+QUERY_STATUS,i need to know channel {channel} current configuration,bm_george,3,0,0.0,0.3831278284390767,ADJUST_GAIN,2
+QUERY_STATUS,i need to know channel {channel} feature status,af_bella,4,0,0.0,0.5871099829673767,SET_GAIN,4
+QUERY_STATUS,i need to know channel {channel} filter,af_bella,2,0,0.0,0.2765627056360245,ADJUST_GAIN,2
+QUERY_STATUS,i need to know channel {channel} filter,bm_george,2,0,0.0,0.6702124774456024,SET_GAIN,2
+QUERY_STATUS,i need to know channel {channel} filter setting,af_bella,1,0,0.0,0.650023877620697,SET_GAIN,1
+QUERY_STATUS,i need to know channel {channel} filter setting,bm_george,4,0,0.0,0.6454221457242966,SET_GAIN,4
+QUERY_STATUS,i need to know channel {channel} gain,af_bella,4,1,0.25,0.2243887223303318,ADJUST_GAIN,2
+QUERY_STATUS,i need to know channel {channel} gain,bm_george,1,0,0.0,0.43904823064804077,ADJUST_GAIN,1
+QUERY_STATUS,i need to know channel {channel} gain setting,af_bella,2,0,0.0,0.5070223212242126,ADJUST_GAIN,2
+QUERY_STATUS,i need to know channel {channel} gain setting,bm_george,3,0,0.0,0.5248189171155294,SET_GAIN,3
+QUERY_STATUS,i need to know channel {channel} power mode,af_bella,2,0,0.0,0.2519073188304901,ENABLE_FEATURE,2
+QUERY_STATUS,i need to know channel {channel} power mode,bm_george,1,0,0.0,0.3642648458480835,SET_GAIN,1
+QUERY_STATUS,i need to know channel {channel} processing feature status,af_bella,3,0,0.0,0.3482132951418559,ADJUST_GAIN,2
+QUERY_STATUS,i need to know channel {channel} processing feature status,bm_george,1,0,0.0,0.6429506540298462,SET_FILTER,1
+QUERY_STATUS,i'd like to know the gain,af_bella,1,0,0.0,0.5157499313354492,UNKNOWN,1
+QUERY_STATUS,i'd like to know the gain setting,bm_george,1,0,0.0,0.5834202766418457,SET_GAIN,1
+QUERY_STATUS,i'd like to know the processing feature status,af_bella,1,0,0.0,0.46805238723754883,SET_GAIN,1
+QUERY_STATUS,please show the all settings on channel {channel},af_bella,3,0,0.0,0.3122062583764394,DISABLE_FEATURE,3
+QUERY_STATUS,please show the all settings on channel {channel},bm_george,1,0,0.0,0.23039975762367249,DISABLE_FILTER,1
+QUERY_STATUS,please show the current configuration on channel {channel},af_bella,2,0,0.0,0.38079290091991425,DISABLE_FEATURE,2
+QUERY_STATUS,please show the current configuration on channel {channel},bm_george,2,0,0.0,0.8058143258094788,SET_FILTER,2
+QUERY_STATUS,please show the feature status on channel {channel},af_bella,2,0,0.0,0.3501172214746475,DISABLE_FILTER,2
+QUERY_STATUS,please show the feature status on channel {channel},bm_george,2,0,0.0,0.30644941329956055,SET_FILTER,2
+QUERY_STATUS,please show the filter on channel {channel},af_bella,1,0,0.0,0.2719855308532715,ENABLE_FEATURE,1
+QUERY_STATUS,please show the filter on channel {channel},bm_george,2,0,0.0,0.35251398384571075,DISABLE_FILTER,2
+QUERY_STATUS,please show the filter setting on channel {channel},af_bella,1,0,0.0,0.2921745777130127,DISABLE_FEATURE,1
+QUERY_STATUS,please show the gain on channel {channel},af_bella,2,1,0.5,0.22168771922588348,ENABLE_FEATURE,1
+QUERY_STATUS,please show the gain on channel {channel},bm_george,2,0,0.0,0.2765601649880409,DISABLE_FILTER,2
+QUERY_STATUS,please show the gain setting on channel {channel},af_bella,2,0,0.0,0.34362736344337463,DISABLE_FEATURE,1
+QUERY_STATUS,please show the gain setting on channel {channel},bm_george,4,0,0.0,0.3161430060863495,DISABLE_FILTER,3
+QUERY_STATUS,please show the power mode on channel {channel},af_bella,3,0,0.0,0.25790080924828845,ENABLE_FEATURE,2
+QUERY_STATUS,please show the power mode on channel {channel},bm_george,1,0,0.0,0.22205232083797455,DISABLE_FEATURE,1
+QUERY_STATUS,please show the processing feature status on channel {channel},af_bella,2,0,0.0,0.48949113488197327,SET_FILTER,2
+QUERY_STATUS,please show the processing feature status on channel {channel},bm_george,3,0,0.0,0.3519810736179352,SET_FILTER,2
+QUERY_STATUS,please tell me the filter,af_bella,1,0,0.0,0.6793026328086853,UNKNOWN,1
+QUERY_STATUS,please tell me the filter setting,af_bella,1,0,0.0,0.3500892221927643,SET_POWER_MODE,1
+QUERY_STATUS,please tell me the gain setting,bm_george,1,0,0.0,0.6018408536911011,ADJUST_GAIN,1
+QUERY_STATUS,please tell me the power mode,af_bella,1,0,0.0,0.48187798261642456,UNKNOWN,1
+QUERY_STATUS,please tell me the processing feature status,bm_george,1,0,0.0,0.29005536437034607,ADJUST_GAIN,1
+QUERY_STATUS,report the all settings,af_bella,1,0,0.0,0.549380898475647,UNKNOWN,1
+QUERY_STATUS,report the feature status,af_bella,1,0,0.0,0.38934212923049927,UNKNOWN,1
+QUERY_STATUS,report the filter setting,bm_george,1,0,0.0,0.22243210673332214,ADJUST_GAIN,1
+QUERY_STATUS,report the gain,bm_george,1,0,0.0,0.6207584142684937,UNKNOWN,1
+QUERY_STATUS,report the gain setting,bm_george,1,0,0.0,0.2552521824836731,SET_POWER_MODE,1
+QUERY_STATUS,show channel {channel} all settings,af_bella,2,0,0.0,0.21956604719161987,SET_GAIN,2
+QUERY_STATUS,show channel {channel} all settings,bm_george,2,0,0.0,0.6370343863964081,SET_GAIN,2
+QUERY_STATUS,show channel {channel} current configuration,af_bella,2,0,0.0,0.6710599362850189,SET_GAIN,2
+QUERY_STATUS,show channel {channel} current configuration,bm_george,2,0,0.0,0.5151474624872208,SET_GAIN,2
+QUERY_STATUS,show channel {channel} feature status,af_bella,3,0,0.0,0.4864005347092946,SET_GAIN,3
+QUERY_STATUS,show channel {channel} feature status,bm_george,2,0,0.0,0.656731367111206,SET_GAIN,2
+QUERY_STATUS,show channel {channel} filter,af_bella,2,0,0.0,0.5654424428939819,UNKNOWN,2
+QUERY_STATUS,show channel {channel} filter,bm_george,2,0,0.0,0.3868595063686371,SET_GAIN,2
+QUERY_STATUS,show channel {channel} filter setting,af_bella,4,0,0.0,0.27689312398433685,SET_POWER_MODE,4
+QUERY_STATUS,show channel {channel} gain,af_bella,4,0,0.0,0.5647401362657547,UNKNOWN,4
+QUERY_STATUS,show channel {channel} gain,bm_george,1,0,0.0,0.24301794171333313,ENABLE_FEATURE,1
+QUERY_STATUS,show channel {channel} gain setting,bm_george,3,0,0.0,0.5242908000946045,SET_GAIN,3
+QUERY_STATUS,show channel {channel} power mode,af_bella,2,0,0.0,0.22248034179210663,UNKNOWN,1
+QUERY_STATUS,show channel {channel} power mode,bm_george,1,0,0.0,0.4850173592567444,ADJUST_GAIN,1
+QUERY_STATUS,show channel {channel} processing feature status,bm_george,3,0,0.0,0.4221231937408447,SET_GAIN,3
+QUERY_STATUS,what is the current all settings setting,af_bella,1,0,0.0,0.251537024974823,SET_POWER_MODE,1
+QUERY_STATUS,what is the current feature status setting,bm_george,1,0,0.0,0.5653769969940186,SET_GAIN,1
+QUERY_STATUS,what is the current gain setting,af_bella,1,0,0.0,0.42340099811553955,UNKNOWN,1
+QUERY_STATUS,what is the current power mode setting,af_bella,1,0,0.0,0.314986914396286,SET_POWER_MODE,1
+QUERY_STATUS,what is the current processing feature status setting,af_bella,1,0,0.0,0.5419439077377319,SET_GAIN,1
+QUERY_STATUS,what's channel {channel} set to for all settings,af_bella,3,0,0.0,0.43676931659380597,ADJUST_GAIN,2
+QUERY_STATUS,what's channel {channel} set to for all settings,bm_george,2,0,0.0,0.33892056345939636,SET_GAIN,2
+QUERY_STATUS,what's channel {channel} set to for current configuration,af_bella,2,0,0.0,0.3046751990914345,ENABLE_FEATURE,1
+QUERY_STATUS,what's channel {channel} set to for current configuration,bm_george,3,0,0.0,0.5661370853583018,SET_FILTER,3
+QUERY_STATUS,what's channel {channel} set to for feature status,af_bella,4,0,0.0,0.4487561210989952,ADJUST_GAIN,3
+QUERY_STATUS,what's channel {channel} set to for filter,af_bella,2,0,0.0,0.2802450358867645,ENABLE_FEATURE,2
+QUERY_STATUS,what's channel {channel} set to for filter,bm_george,1,0,0.0,0.2564888298511505,ENABLE_FEATURE,1
+QUERY_STATUS,what's channel {channel} set to for filter setting,af_bella,1,0,0.0,0.493983656167984,SET_GAIN,1
+QUERY_STATUS,what's channel {channel} set to for filter setting,bm_george,1,0,0.0,0.591859757900238,SET_GAIN,1
+QUERY_STATUS,what's channel {channel} set to for gain,af_bella,1,1,1.0,0.22697481513023376,,0
+QUERY_STATUS,what's channel {channel} set to for gain,bm_george,3,0,0.0,0.24647901952266693,ADJUST_GAIN,2
+QUERY_STATUS,what's channel {channel} set to for gain setting,af_bella,1,0,0.0,0.3177226781845093,ADJUST_GAIN,1
+QUERY_STATUS,what's channel {channel} set to for gain setting,bm_george,3,0,0.0,0.594188392162323,SET_GAIN,3
+QUERY_STATUS,what's channel {channel} set to for power mode,af_bella,2,0,0.0,0.30880409479141235,ENABLE_FEATURE,2
+QUERY_STATUS,what's channel {channel} set to for power mode,bm_george,2,0,0.0,0.29302817583084106,DISABLE_FILTER,1
+QUERY_STATUS,what's channel {channel} set to for processing feature status,af_bella,2,0,0.0,0.38108980655670166,SET_GAIN,2
+QUERY_STATUS,what's channel {channel} set to for processing feature status,bm_george,2,0,0.0,0.7082335948944092,SET_FILTER,2
+QUERY_STATUS,would you report channel {channel} all settings,af_bella,1,0,0.0,0.6619632840156555,SET_GAIN,1
+QUERY_STATUS,would you report channel {channel} feature status,bm_george,1,0,0.0,0.7810911536216736,SET_GAIN,1
+QUERY_STATUS,would you report channel {channel} filter,af_bella,2,1,0.5,0.20397251099348068,DISABLE_FILTER,1
+QUERY_STATUS,would you report channel {channel} filter,bm_george,1,0,0.0,0.6784512400627136,SET_GAIN,1
+QUERY_STATUS,would you report channel {channel} filter setting,af_bella,2,0,0.0,0.5834424793720245,SET_GAIN,2
+QUERY_STATUS,would you report channel {channel} filter setting,bm_george,1,0,0.0,0.6248453259468079,SET_GAIN,1
+QUERY_STATUS,would you report channel {channel} gain,af_bella,1,1,1.0,0.2321753352880478,,0
+QUERY_STATUS,would you report channel {channel} gain,bm_george,1,0,0.0,0.3166392743587494,ADJUST_GAIN,1
+QUERY_STATUS,would you report channel {channel} gain setting,af_bella,1,0,0.0,0.5757617950439453,SET_GAIN,1
+QUERY_STATUS,would you report channel {channel} power mode,af_bella,1,0,0.0,0.27684298157691956,DISABLE_FILTER,1
+QUERY_STATUS,would you report channel {channel} processing feature status,af_bella,1,0,0.0,0.35835134983062744,SET_FILTER,1
+RESET_CONFIGURATION,audio configuration should use the original configuration,af_bella,1,0,0.0,0.7474727034568787,SET_FILTER,1
+RESET_CONFIGURATION,can you clear channel {channel} settings,af_bella,2,0,0.0,0.4281203895807266,SET_GAIN,2
+RESET_CONFIGURATION,can you clear channel {channel} settings,bm_george,4,0,0.0,0.5232724696397781,SET_GAIN,4
+RESET_CONFIGURATION,channel {channel} needs its original settings again,af_bella,4,0,0.0,0.534759633243084,SET_GAIN,4
+RESET_CONFIGURATION,channel {channel} needs its original settings again,bm_george,1,0,0.0,0.502992570400238,SET_FILTER,1
+RESET_CONFIGURATION,channel {channel} should go back to its defaults,af_bella,3,0,0.0,0.5311866601308187,SET_GAIN,3
+RESET_CONFIGURATION,channel {channel} should go back to its defaults,bm_george,2,0,0.0,0.6936830580234528,SET_GAIN,2
+RESET_CONFIGURATION,clear channel {channel} out,bm_george,2,0,0.0,0.4457419216632843,QUERY_STATUS,1
+RESET_CONFIGURATION,clear the settings for channel {channel},af_bella,4,0,0.0,0.23548933863639832,ENABLE_FEATURE,4
+RESET_CONFIGURATION,could you clear channel {channel} settings,af_bella,3,0,0.0,0.44730215271313983,SET_GAIN,3
+RESET_CONFIGURATION,could you clear channel {channel} settings,bm_george,2,0,0.0,0.4897584021091461,SET_GAIN,2
+RESET_CONFIGURATION,please clear the settings on channel {channel},af_bella,2,0,0.0,0.3151673525571823,DISABLE_FEATURE,1
+RESET_CONFIGURATION,please clear the settings on channel {channel},bm_george,1,0,0.0,0.5721091628074646,DISABLE_FILTER,1
+RESET_CONFIGURATION,please put channel {channel} on its defaults,bm_george,3,0,0.0,0.5065156718095144,SET_GAIN,3
+RESET_CONFIGURATION,please reset channel {channel} to default settings,af_bella,4,0,0.0,0.5925989598035812,ADJUST_GAIN,4
+RESET_CONFIGURATION,please reset channel {channel} to default settings,bm_george,1,0,0.0,0.3778625428676605,SET_FILTER,1
+RESET_CONFIGURATION,please restore audio configuration to defaults,bm_george,1,0,0.0,0.35226112604141235,SET_FILTER,1
+RESET_CONFIGURATION,please restore audio settings to defaults,af_bella,1,0,0.0,0.42570897936820984,ADJUST_GAIN,1
+RESET_CONFIGURATION,please return all settings to its original configuration,bm_george,1,0,0.0,0.5174822807312012,SET_FILTER,1
+RESET_CONFIGURATION,please return audio settings to its original configuration,af_bella,1,0,0.0,0.5975005030632019,SET_THRESHOLD,1
+RESET_CONFIGURATION,please return the entire configuration to its original configuration,af_bella,1,0,0.0,0.6994823217391968,SET_THRESHOLD,1
+RESET_CONFIGURATION,put channel {channel} back to default,af_bella,2,0,0.0,0.2730472534894943,QUERY_STATUS,2
+RESET_CONFIGURATION,put channel {channel} back to default,bm_george,2,0,0.0,0.6955361664295197,SET_GAIN,1
+RESET_CONFIGURATION,put the original settings back on channel {channel},af_bella,2,0,0.0,0.25720229744911194,DISABLE_FILTER,1
+RESET_CONFIGURATION,put the original settings back on channel {channel},bm_george,3,0,0.0,0.3467750549316406,DISABLE_FEATURE,3
+RESET_CONFIGURATION,reset the configuration on channel {channel},af_bella,2,0,0.0,0.44141730666160583,DISABLE_FILTER,2
+RESET_CONFIGURATION,reset the configuration on channel {channel},bm_george,2,0,0.0,0.2783777639269829,DISABLE_FEATURE,1
+RESET_CONFIGURATION,restore all settings to default settings,af_bella,1,0,0.0,0.4192136228084564,ADJUST_GAIN,1
+RESET_CONFIGURATION,restore audio settings to default settings,bm_george,1,0,0.0,0.3028179109096527,SET_GAIN,1
+RESET_CONFIGURATION,return all settings to its original settings,af_bella,1,0,0.0,0.5952050089836121,SET_GAIN,1
+RESET_CONFIGURATION,return audio configuration to its original settings,af_bella,1,0,0.0,0.5468398332595825,SET_FILTER,1
+RESET_CONFIGURATION,return channel {channel} to defaults,af_bella,2,0,0.0,0.4189533442258835,SET_GAIN,2
+RESET_CONFIGURATION,return channel {channel} to defaults,bm_george,1,0,0.0,0.5693235397338867,ADJUST_GAIN,1
+RESET_CONFIGURATION,return the entire configuration to its original settings,bm_george,1,0,0.0,0.8538457155227661,SET_THRESHOLD,1
+RESET_CONFIGURATION,start audio configuration over,af_bella,1,0,0.0,0.2698667347431183,ENABLE_FEATURE,1
+RESET_CONFIGURATION,start audio settings over,bm_george,1,0,0.0,0.33177289366722107,SET_GAIN,1
+RESET_CONFIGURATION,take audio configuration back to normal,bm_george,1,0,0.0,0.20686697959899902,SET_GAIN,1
+RESET_CONFIGURATION,take audio settings back to normal,af_bella,1,0,0.0,0.2797621786594391,ENABLE_FEATURE,1
+RESET_CONFIGURATION,take the entire configuration back to normal,af_bella,1,0,0.0,0.41034996509552,SET_GAIN,1
+RESET_CONFIGURATION,the entire configuration needs the default configuration,bm_george,1,0,0.0,0.5872281193733215,SET_FILTER,1
+RESET_CONFIGURATION,the settings on channel {channel} should be cleared,af_bella,1,0,0.0,0.3389122486114502,SET_GAIN,1
+RESET_CONFIGURATION,the settings on channel {channel} should be cleared,bm_george,3,0,0.0,0.20459519823392233,DISABLE_FEATURE,1
+RESET_CONFIGURATION,would you clear channel {channel} settings,af_bella,4,0,0.0,0.42859122157096863,SET_GAIN,4
+RESET_CONFIGURATION,would you clear channel {channel} settings,bm_george,1,0,0.0,0.510180652141571,SET_GAIN,1
+SET_FILTER,apply a {filter_type} cutoff of {frequency} to channel {channel},af_bella,29,25,0.8620689655172413,0.6946882091719528,SET_THRESHOLD,4
+SET_FILTER,apply a {filter_type} cutoff of {frequency} to channel {channel},bm_george,27,2,0.07407407407407407,0.762201174541756,SET_THRESHOLD,25
+SET_FILTER,can you configure channel {channel} with a {frequency} {filter_type} filter,af_bella,14,1,0.07142857142857142,0.7576790962900434,SET_THRESHOLD,13
+SET_FILTER,can you configure channel {channel} with a {frequency} {filter_type} filter,bm_george,18,0,0.0,0.8166045347849528,SET_THRESHOLD,18
+SET_FILTER,could you configure channel {channel} with a {frequency} {filter_type} filter,af_bella,15,0,0.0,0.7445164720217387,SET_THRESHOLD,15
+SET_FILTER,could you configure channel {channel} with a {frequency} {filter_type} filter,bm_george,18,0,0.0,0.8061383035447862,SET_THRESHOLD,18
+SET_FILTER,give channel {channel} {frequency} {filter_type} filtering,af_bella,21,14,0.6666666666666666,0.4876188862891424,SET_GAIN,5
+SET_FILTER,give channel {channel} {frequency} {filter_type} filtering,bm_george,30,24,0.8,0.5159395813941956,ADJUST_GAIN,4
+SET_FILTER,input {channel} should have a {filter_type} filter at {frequency},af_bella,28,26,0.9285714285714286,0.7416104663695607,SET_THRESHOLD,2
+SET_FILTER,input {channel} should have a {filter_type} filter at {frequency},bm_george,27,13,0.48148148148148145,0.6626037591033511,SET_THRESHOLD,14
+SET_FILTER,please put a {frequency} {filter_type} filter on channel {channel},af_bella,23,22,0.9565217391304348,0.7670883808446967,SET_THRESHOLD,1
+SET_FILTER,please put a {frequency} {filter_type} filter on channel {channel},bm_george,25,17,0.68,0.5124279546737671,SET_THRESHOLD,8
+SET_FILTER,please set input {channel} to a {filter_type} cutoff of {frequency},af_bella,22,17,0.7727272727272727,0.6495556899092414,SET_THRESHOLD,5
+SET_FILTER,please set input {channel} to a {filter_type} cutoff of {frequency},bm_george,20,1,0.05,0.497951041162014,SET_THRESHOLD,19
+SET_FILTER,put {filter_type} at {frequency} on input {channel},af_bella,14,9,0.6428571428571429,0.37283203644411905,ADJUST_GAIN,2
+SET_FILTER,put {filter_type} at {frequency} on input {channel},bm_george,25,25,1.0,0.8017806386947632,,0
+SET_FILTER,set input {channel} filtering to {filter_type} at {frequency},af_bella,18,16,0.8888888888888888,0.7311244739426507,SET_GAIN,1
+SET_FILTER,set input {channel} filtering to {filter_type} at {frequency},bm_george,16,6,0.375,0.6930163688957691,SET_THRESHOLD,10
+SET_FILTER,the filter on channel {channel} needs to be {filter_type} at {frequency},af_bella,20,1,0.05,0.6953871309757232,SET_THRESHOLD,19
+SET_FILTER,the filter on channel {channel} needs to be {filter_type} at {frequency},bm_george,15,2,0.13333333333333333,0.5362788140773773,SET_THRESHOLD,13
+SET_FILTER,would you configure channel {channel} with a {frequency} {filter_type} filter,af_bella,17,0,0.0,0.758921717896181,SET_THRESHOLD,17
+SET_FILTER,would you configure channel {channel} with a {frequency} {filter_type} filter,bm_george,8,0,0.0,0.8438237607479095,SET_THRESHOLD,8
+SET_GAIN,can you put input {channel} at minus nine db,bm_george,1,1,1.0,0.4813486933708191,,0
+SET_GAIN,can you put input {channel} at minus six db,af_bella,1,1,1.0,0.7341051697731018,,0
+SET_GAIN,can you put input {channel} at minus six db,bm_george,2,1,0.5,0.5142927169799805,ADJUST_GAIN,1
+SET_GAIN,can you put input {channel} at nine db,af_bella,2,2,1.0,0.5567359030246735,,0
+SET_GAIN,can you put input {channel} at six db,af_bella,1,1,1.0,0.6238943934440613,,0
+SET_GAIN,can you put input {channel} at zero db,af_bella,1,1,1.0,0.47571834921836853,,0
+SET_GAIN,can you put input {channel} at zero db,bm_george,1,1,1.0,0.41434869170188904,,0
+SET_GAIN,can you put input {channel} at {value} db,af_bella,4,4,1.0,0.6449381411075592,,0
+SET_GAIN,can you put input {channel} at {value} db,bm_george,7,6,0.8571428571428571,0.5723213340554919,ADJUST_GAIN,1
+SET_GAIN,can you put input {channel} at {value} decibels,af_bella,8,7,0.875,0.665172528475523,ADJUST_GAIN,1
+SET_GAIN,can you put input {channel} at {value} decibels,bm_george,4,1,0.25,0.431329108774662,SET_FILTER,2
+SET_GAIN,configure input {channel} gain at minus nine db,af_bella,2,0,0.0,0.44797012209892273,ADJUST_GAIN,1
+SET_GAIN,configure input {channel} gain at minus six db,bm_george,2,0,0.0,0.45227065682411194,ADJUST_GAIN,2
+SET_GAIN,configure input {channel} gain at minus three db,bm_george,4,0,0.0,0.595766194164753,SET_FILTER,4
+SET_GAIN,configure input {channel} gain at minus twelve db,af_bella,2,1,0.5,0.5003133863210678,ADJUST_GAIN,1
+SET_GAIN,configure input {channel} gain at minus twelve db,bm_george,1,0,0.0,0.5934742093086243,SET_FILTER,1
+SET_GAIN,configure input {channel} gain at nine db,af_bella,1,1,1.0,0.5136096477508545,,0
+SET_GAIN,configure input {channel} gain at nine db,bm_george,1,1,1.0,0.4501309096813202,,0
+SET_GAIN,configure input {channel} gain at six db,af_bella,2,2,1.0,0.6944609582424164,,0
+SET_GAIN,configure input {channel} gain at three db,af_bella,1,0,0.0,0.48445552587509155,ADJUST_GAIN,1
+SET_GAIN,configure input {channel} gain at zero db,af_bella,1,1,1.0,0.5874378085136414,,0
+SET_GAIN,configure input {channel} gain at zero db,bm_george,1,1,1.0,0.44548091292381287,,0
+SET_GAIN,configure input {channel} gain at {value} db,af_bella,8,4,0.5,0.4912439398467541,ADJUST_GAIN,4
+SET_GAIN,configure input {channel} gain at {value} db,bm_george,8,4,0.5,0.5682763159275055,SET_FILTER,4
+SET_GAIN,configure input {channel} gain at {value} decibels,af_bella,6,3,0.5,0.5218721528848013,SET_FILTER,2
+SET_GAIN,configure input {channel} gain at {value} decibels,bm_george,5,0,0.0,0.730147910118103,SET_FILTER,4
+SET_GAIN,could you put input {channel} at minus six db,bm_george,1,0,0.0,0.463790625333786,ADJUST_GAIN,1
+SET_GAIN,could you put input {channel} at minus three db,af_bella,1,1,1.0,0.7413363456726074,,0
+SET_GAIN,could you put input {channel} at minus three db,bm_george,1,1,1.0,0.624636173248291,,0
+SET_GAIN,could you put input {channel} at minus twelve db,bm_george,1,1,1.0,0.7229915857315063,,0
+SET_GAIN,could you put input {channel} at nine db,bm_george,1,0,0.0,0.49582186341285706,ADJUST_GAIN,1
+SET_GAIN,could you put input {channel} at three db,af_bella,1,1,1.0,0.550000011920929,,0
+SET_GAIN,could you put input {channel} at three db,bm_george,1,1,1.0,0.6057115793228149,,0
+SET_GAIN,could you put input {channel} at {value} db,af_bella,5,5,1.0,0.6739613056182862,,0
+SET_GAIN,could you put input {channel} at {value} db,bm_george,7,5,0.7142857142857143,0.5464937218597957,ADJUST_GAIN,2
+SET_GAIN,could you put input {channel} at {value} decibels,af_bella,1,0,0.0,0.47844403982162476,ADJUST_GAIN,1
+SET_GAIN,could you put input {channel} at {value} decibels,bm_george,6,0,0.0,0.4506048709154129,SET_FILTER,4
+SET_GAIN,give channel {channel} minus six db,af_bella,1,1,1.0,0.5551367998123169,,0
+SET_GAIN,give channel {channel} minus three db,bm_george,2,1,0.5,0.42125624418258667,ADJUST_GAIN,1
+SET_GAIN,give channel {channel} minus twelve db,af_bella,1,1,1.0,0.46779167652130127,,0
+SET_GAIN,give channel {channel} minus twelve db,bm_george,2,2,1.0,0.540491372346878,,0
+SET_GAIN,give channel {channel} nine db,af_bella,2,2,1.0,0.34747345745563507,,0
+SET_GAIN,give channel {channel} nine db,bm_george,1,1,1.0,0.5676404237747192,,0
+SET_GAIN,give channel {channel} six db,af_bella,1,0,0.0,0.2817099094390869,SET_POWER_MODE,1
+SET_GAIN,give channel {channel} zero db,af_bella,1,0,0.0,0.3333149552345276,ADJUST_GAIN,1
+SET_GAIN,give channel {channel} zero db,bm_george,1,0,0.0,0.34533751010894775,DISABLE_FILTER,1
+SET_GAIN,give channel {channel} {value} db,af_bella,8,6,0.75,0.407894030213356,QUERY_STATUS,2
+SET_GAIN,give channel {channel} {value} db,bm_george,3,2,0.6666666666666666,0.6342796583970388,DISABLE_FILTER,1
+SET_GAIN,give channel {channel} {value} decibels,af_bella,8,6,0.75,0.6041791662573814,ADJUST_GAIN,2
+SET_GAIN,give channel {channel} {value} decibels,bm_george,9,6,0.6666666666666666,0.5706413620048099,DISABLE_FILTER,2
+SET_GAIN,input {channel} needs to be at minus six db,af_bella,1,1,1.0,0.7751554250717163,,0
+SET_GAIN,input {channel} needs to be at nine db,bm_george,1,1,1.0,0.5166200399398804,,0
+SET_GAIN,input {channel} needs to be at six db,af_bella,2,2,1.0,0.6635947823524475,,0
+SET_GAIN,input {channel} needs to be at three db,bm_george,1,1,1.0,0.35269075632095337,,0
+SET_GAIN,input {channel} needs to be at twelve db,af_bella,1,1,1.0,0.7355584502220154,,0
+SET_GAIN,input {channel} needs to be at zero db,af_bella,3,3,1.0,0.5024272302786509,,0
+SET_GAIN,input {channel} needs to be at {value} db,af_bella,11,11,1.0,0.559912692416798,,0
+SET_GAIN,input {channel} needs to be at {value} db,bm_george,10,8,0.8,0.470685675740242,SET_FILTER,2
+SET_GAIN,input {channel} needs to be at {value} decibels,af_bella,6,3,0.5,0.4936363051335017,ADJUST_GAIN,3
+SET_GAIN,input {channel} needs to be at {value} decibels,bm_george,9,1,0.1111111111111111,0.5290415783723196,SET_FILTER,7
+SET_GAIN,please change channel {channel} to minus nine db,af_bella,3,0,0.0,0.3791735768318176,ADJUST_GAIN,3
+SET_GAIN,please change channel {channel} to minus six db,af_bella,2,0,0.0,0.4905628263950348,ADJUST_GAIN,2
+SET_GAIN,please change channel {channel} to minus three db,bm_george,1,0,0.0,0.6048234105110168,SET_FILTER,1
+SET_GAIN,please change channel {channel} to nine db,af_bella,2,0,0.0,0.5612279027700424,ADJUST_GAIN,2
+SET_GAIN,please change channel {channel} to three db,af_bella,1,0,0.0,0.5374959707260132,ADJUST_GAIN,1
+SET_GAIN,please change channel {channel} to three db,bm_george,1,1,1.0,0.4200218617916107,,0
+SET_GAIN,please change channel {channel} to twelve db,af_bella,2,1,0.5,0.5704158246517181,ADJUST_GAIN,1
+SET_GAIN,please change channel {channel} to zero db,bm_george,1,1,1.0,0.4555414915084839,,0
+SET_GAIN,please change channel {channel} to {value} db,af_bella,10,4,0.4,0.4762789994478226,ADJUST_GAIN,6
+SET_GAIN,please change channel {channel} to {value} db,bm_george,7,2,0.2857142857142857,0.5100868514605931,SET_FILTER,3
+SET_GAIN,please change channel {channel} to {value} decibels,af_bella,9,1,0.1111111111111111,0.5129467050234476,ADJUST_GAIN,7
+SET_GAIN,please change channel {channel} to {value} decibels,bm_george,6,1,0.16666666666666666,0.5496412167946497,SET_FILTER,5
+SET_GAIN,please configure input {channel} for minus nine db,bm_george,1,0,0.0,0.6438027024269104,SET_FILTER,1
+SET_GAIN,please configure input {channel} for minus six db,af_bella,2,0,0.0,0.443845272064209,ADJUST_GAIN,1
+SET_GAIN,please configure input {channel} for minus six db,bm_george,1,0,0.0,0.42453449964523315,SET_FILTER,1
+SET_GAIN,please configure input {channel} for minus three db,af_bella,1,0,0.0,0.4033297300338745,ADJUST_GAIN,1
+SET_GAIN,please configure input {channel} for minus twelve db,af_bella,3,1,0.3333333333333333,0.5569467643896738,ADJUST_GAIN,1
+SET_GAIN,please configure input {channel} for minus twelve db,bm_george,1,0,0.0,0.5301680564880371,SET_FILTER,1
+SET_GAIN,please configure input {channel} for nine db,af_bella,2,0,0.0,0.5645196437835693,ADJUST_GAIN,2
+SET_GAIN,please configure input {channel} for six db,af_bella,1,1,1.0,0.6606007218360901,,0
+SET_GAIN,please configure input {channel} for six db,bm_george,1,1,1.0,0.42650309205055237,,0
+SET_GAIN,please configure input {channel} for twelve db,af_bella,2,2,1.0,0.6570144295692444,,0
+SET_GAIN,please configure input {channel} for {value} db,af_bella,9,3,0.3333333333333333,0.4642733898427751,ADJUST_GAIN,5
+SET_GAIN,please configure input {channel} for {value} db,bm_george,6,0,0.0,0.6157891849676768,SET_FILTER,5
+SET_GAIN,please configure input {channel} for {value} decibels,af_bella,9,2,0.2222222222222222,0.505951421128379,SET_FILTER,5
+SET_GAIN,please configure input {channel} for {value} decibels,bm_george,6,0,0.0,0.6421071787675222,SET_FILTER,3
+SET_GAIN,put minus six db on input {channel},af_bella,5,0,0.0,0.3355539321899414,ADJUST_GAIN,4
+SET_GAIN,put minus three db on input {channel},af_bella,1,0,0.0,0.34301814436912537,DISABLE_FEATURE,1
+SET_GAIN,put minus twelve db on input {channel},af_bella,1,0,0.0,0.41749024391174316,ADJUST_GAIN,1
+SET_GAIN,put minus twelve db on input {channel},bm_george,1,0,0.0,0.35247695446014404,ADJUST_GAIN,1
+SET_GAIN,put six db on input {channel},af_bella,2,0,0.0,0.46580637991428375,ADJUST_GAIN,2
+SET_GAIN,put three db on input {channel},bm_george,2,1,0.5,0.35394200682640076,DISABLE_FILTER,1
+SET_GAIN,put twelve db on input {channel},af_bella,2,0,0.0,0.48032769560813904,ADJUST_GAIN,2
+SET_GAIN,put zero db on input {channel},bm_george,2,0,0.0,0.6940180063247681,DISABLE_FILTER,2
+SET_GAIN,put {value} db on input {channel},af_bella,13,0,0.0,0.3765282848706612,ADJUST_GAIN,7
+SET_GAIN,put {value} db on input {channel},bm_george,8,2,0.25,0.33215549774467945,DISABLE_FILTER,2
+SET_GAIN,put {value} decibels on input {channel},af_bella,7,2,0.2857142857142857,0.30394372769764494,DISABLE_FILTER,3
+SET_GAIN,put {value} decibels on input {channel},bm_george,6,1,0.16666666666666666,0.33084092289209366,SET_FILTER,3
+SET_GAIN,set the gain for channel {channel} at minus nine db,af_bella,1,0,0.0,0.7468395829200745,SET_FILTER,1
+SET_GAIN,set the gain for channel {channel} at minus six db,af_bella,2,1,0.5,0.46688269078731537,ADJUST_GAIN,1
+SET_GAIN,set the gain for channel {channel} at minus six db,bm_george,1,0,0.0,0.36374345421791077,SET_FILTER,1
+SET_GAIN,set the gain for channel {channel} at minus three db,af_bella,2,1,0.5,0.4783984422683716,ADJUST_GAIN,1
+SET_GAIN,set the gain for channel {channel} at minus twelve db,af_bella,1,0,0.0,0.3929338753223419,ADJUST_GAIN,1
+SET_GAIN,set the gain for channel {channel} at minus twelve db,bm_george,1,0,0.0,0.37533149123191833,ADJUST_GAIN,1
+SET_GAIN,set the gain for channel {channel} at nine db,af_bella,1,1,1.0,0.6690647602081299,,0
+SET_GAIN,set the gain for channel {channel} at six db,af_bella,1,1,1.0,0.683833122253418,,0
+SET_GAIN,set the gain for channel {channel} at six db,bm_george,1,1,1.0,0.6633826494216919,,0
+SET_GAIN,set the gain for channel {channel} at three db,af_bella,1,1,1.0,0.5493557453155518,,0
+SET_GAIN,set the gain for channel {channel} at three db,bm_george,1,1,1.0,0.6496483087539673,,0
+SET_GAIN,set the gain for channel {channel} at twelve db,af_bella,1,0,0.0,0.46709299087524414,ADJUST_GAIN,1
+SET_GAIN,set the gain for channel {channel} at zero db,af_bella,2,2,1.0,0.6350284218788147,,0
+SET_GAIN,set the gain for channel {channel} at {value} db,af_bella,4,3,0.75,0.5129984095692635,ADJUST_GAIN,1
+SET_GAIN,set the gain for channel {channel} at {value} db,bm_george,12,7,0.5833333333333334,0.5623484899600347,SET_FILTER,4
+SET_GAIN,set the gain for channel {channel} at {value} decibels,af_bella,4,0,0.0,0.5224254205822945,SET_FILTER,4
+SET_GAIN,set the gain for channel {channel} at {value} decibels,bm_george,9,0,0.0,0.6893810828526815,SET_FILTER,7
+SET_GAIN,the gain for channel {channel} should be minus nine db,bm_george,2,0,0.0,0.7512556910514832,SET_FILTER,2
+SET_GAIN,the gain for channel {channel} should be minus six db,af_bella,1,0,0.0,0.48067277669906616,ADJUST_GAIN,1
+SET_GAIN,the gain for channel {channel} should be minus three db,bm_george,2,0,0.0,0.737272322177887,SET_FILTER,2
+SET_GAIN,the gain for channel {channel} should be minus twelve db,af_bella,2,1,0.5,0.4332921504974365,SET_FILTER,1
+SET_GAIN,the gain for channel {channel} should be minus twelve db,bm_george,1,0,0.0,0.44933298230171204,ADJUST_GAIN,1
+SET_GAIN,the gain for channel {channel} should be nine db,af_bella,3,3,1.0,0.6219323873519897,,0
+SET_GAIN,the gain for channel {channel} should be six db,af_bella,1,0,0.0,0.4742013216018677,ADJUST_GAIN,1
+SET_GAIN,the gain for channel {channel} should be six db,bm_george,1,1,1.0,0.5267075300216675,,0
+SET_GAIN,the gain for channel {channel} should be twelve db,bm_george,3,0,0.0,0.3764967123667399,ADJUST_GAIN,2
+SET_GAIN,the gain for channel {channel} should be zero db,af_bella,1,1,1.0,0.4422062337398529,,0
+SET_GAIN,the gain for channel {channel} should be {value} db,af_bella,5,4,0.8,0.5671768069267273,ADJUST_GAIN,1
+SET_GAIN,the gain for channel {channel} should be {value} db,bm_george,12,1,0.08333333333333333,0.5748569294810295,SET_FILTER,9
+SET_GAIN,the gain for channel {channel} should be {value} decibels,af_bella,6,0,0.0,0.7008830010890961,SET_FILTER,6
+SET_GAIN,the gain for channel {channel} should be {value} decibels,bm_george,5,0,0.0,0.6950827300548553,SET_FILTER,4
+SET_GAIN,would you put input {channel} at minus six db,af_bella,1,1,1.0,0.6636567115783691,,0
+SET_GAIN,would you put input {channel} at minus three db,af_bella,1,1,1.0,0.7070102691650391,,0
+SET_GAIN,would you put input {channel} at minus twelve db,bm_george,1,1,1.0,0.7457451820373535,,0
+SET_GAIN,would you put input {channel} at nine db,af_bella,1,1,1.0,0.5930399894714355,,0
+SET_GAIN,would you put input {channel} at six db,bm_george,3,3,1.0,0.7641533414522806,,0
+SET_GAIN,would you put input {channel} at three db,bm_george,3,3,1.0,0.5987447301546732,,0
+SET_GAIN,would you put input {channel} at {value} db,af_bella,3,3,1.0,0.7615654071172079,,0
+SET_GAIN,would you put input {channel} at {value} db,bm_george,7,7,1.0,0.46742886304855347,,0
+SET_GAIN,would you put input {channel} at {value} decibels,af_bella,7,5,0.7142857142857143,0.5459584295749664,ADJUST_GAIN,2
+SET_GAIN,would you put input {channel} at {value} decibels,bm_george,5,0,0.0,0.5113615155220032,SET_FILTER,3
+SET_POWER_MODE,can you select the {power_mode} power profile,af_bella,2,0,0.0,0.24510128051042557,DISABLE_FEATURE,1
+SET_POWER_MODE,can you select the {power_mode} power profile,bm_george,1,0,0.0,0.42269980907440186,SET_GAIN,1
+SET_POWER_MODE,can you set the operating mode to {power_mode},bm_george,3,0,0.0,0.6112479964892069,SET_GAIN,2
+SET_POWER_MODE,change power mode to {power_mode},af_bella,1,0,0.0,0.5478516221046448,ADJUST_GAIN,1
+SET_POWER_MODE,change power mode to {power_mode},bm_george,1,0,0.0,0.663131058216095,SET_GAIN,1
+SET_POWER_MODE,could you select the power saving power profile,bm_george,1,0,0.0,0.5708487629890442,DISABLE_FILTER,1
+SET_POWER_MODE,could you select the {power_mode} power profile,bm_george,1,0,0.0,0.4016339182853699,DISABLE_FILTER,1
+SET_POWER_MODE,could you set the operating mode to normal,af_bella,1,0,0.0,0.3127177357673645,DISABLE_FEATURE,1
+SET_POWER_MODE,device operation needs the power saving setting,bm_george,1,0,0.0,0.7986389994621277,SET_FILTER,1
+SET_POWER_MODE,device operation needs the {power_mode} setting,af_bella,2,0,0.0,0.5486134886741638,ADJUST_GAIN,2
+SET_POWER_MODE,device operation needs the {power_mode} setting,bm_george,1,0,0.0,0.3622616231441498,SET_GAIN,1
+SET_POWER_MODE,go with the power saving setting,bm_george,1,0,0.0,0.5421164631843567,SET_GAIN,1
+SET_POWER_MODE,go with the {power_mode} setting,af_bella,1,0,0.0,0.6288277506828308,UNKNOWN,1
+SET_POWER_MODE,go with the {power_mode} setting,bm_george,1,0,0.0,0.5554383993148804,SET_GAIN,1
+SET_POWER_MODE,please change power mode to normal,af_bella,1,1,1.0,0.4904569089412689,,0
+SET_POWER_MODE,please change power mode to power saving,af_bella,1,0,0.0,0.3889959752559662,ADJUST_GAIN,1
+SET_POWER_MODE,please change power mode to {power_mode},af_bella,2,2,1.0,0.4461185932159424,,0
+SET_POWER_MODE,please change power mode to {power_mode},bm_george,1,0,0.0,0.573731005191803,SET_GAIN,1
+SET_POWER_MODE,please select the normal power profile,af_bella,1,0,0.0,0.29591530561447144,DISABLE_FEATURE,1
+SET_POWER_MODE,please select the power saving power profile,af_bella,1,0,0.0,0.36355331540107727,DISABLE_FEATURE,1
+SET_POWER_MODE,please set operation to power saving,af_bella,1,0,0.0,0.33919432759284973,ADJUST_GAIN,1
+SET_POWER_MODE,please set operation to {power_mode},bm_george,2,0,0.0,0.35450513660907745,SET_GAIN,1
+SET_POWER_MODE,please use {power_mode} mode,af_bella,1,0,0.0,0.5030738711357117,UNKNOWN,1
+SET_POWER_MODE,please use {power_mode} mode,bm_george,3,0,0.0,0.28492886821428937,ENABLE_FEATURE,2
+SET_POWER_MODE,power mode should be normal,af_bella,1,0,0.0,0.4241682291030884,UNKNOWN,1
+SET_POWER_MODE,power mode should be power saving,bm_george,1,0,0.0,0.4915076494216919,SET_GAIN,1
+SET_POWER_MODE,power mode should be {power_mode},af_bella,1,0,0.0,0.33264216780662537,SET_GAIN,1
+SET_POWER_MODE,power mode should be {power_mode},bm_george,2,0,0.0,0.3612919971346855,ADJUST_GAIN,1
+SET_POWER_MODE,put the device on normal,af_bella,1,0,0.0,0.6651331186294556,UNKNOWN,1
+SET_POWER_MODE,put the device on {power_mode},af_bella,4,0,0.0,0.35786305367946625,UNKNOWN,2
+SET_POWER_MODE,run on the normal profile,bm_george,1,0,0.0,0.4405684471130371,ADJUST_GAIN,1
+SET_POWER_MODE,run on the power saving profile,bm_george,1,0,0.0,0.5845500230789185,SET_GAIN,1
+SET_POWER_MODE,run on the {power_mode} profile,af_bella,3,0,0.0,0.3605343699455261,QUERY_STATUS,2
+SET_POWER_MODE,run on the {power_mode} profile,bm_george,1,0,0.0,0.30213674902915955,QUERY_STATUS,1
+SET_POWER_MODE,select {power_mode} for device operation,af_bella,1,0,0.0,0.4507979154586792,ADJUST_GAIN,1
+SET_POWER_MODE,select {power_mode} for device operation,bm_george,1,0,0.0,0.7020503878593445,SET_GAIN,1
+SET_POWER_MODE,set the operating mode to power saving,af_bella,1,0,0.0,0.7482507824897766,SET_GAIN,1
+SET_POWER_MODE,set the operating mode to {power_mode},af_bella,3,0,0.0,0.39350834488868713,SET_GAIN,2
+SET_POWER_MODE,set the operating mode to {power_mode},bm_george,1,0,0.0,0.47219353914260864,ADJUST_GAIN,1
+SET_POWER_MODE,the operating mode needs to be normal,bm_george,1,0,0.0,0.6439591646194458,SET_GAIN,1
+SET_POWER_MODE,the operating mode needs to be {power_mode},bm_george,1,0,0.0,0.5787072777748108,SET_GAIN,1
+SET_POWER_MODE,the selected power profile should be {power_mode},af_bella,2,0,0.0,0.7143405079841614,SET_GAIN,2
+SET_POWER_MODE,the selected power profile should be {power_mode},bm_george,1,0,0.0,0.3355925679206848,SET_FILTER,1
+SET_POWER_MODE,use the normal power profile,bm_george,1,0,0.0,0.275495320558548,ENABLE_FEATURE,1
+SET_POWER_MODE,use the power saving power profile,af_bella,1,0,0.0,0.30795547366142273,DISABLE_FEATURE,1
+SET_POWER_MODE,use the {power_mode} power profile,af_bella,1,1,1.0,0.3873935639858246,,0
+SET_POWER_MODE,use the {power_mode} power profile,bm_george,2,0,0.0,0.24810847640037537,ENABLE_FEATURE,2
+SET_POWER_MODE,would you select the normal power profile,bm_george,1,0,0.0,0.5173282623291016,DISABLE_FILTER,1
+SET_POWER_MODE,would you select the {power_mode} power profile,af_bella,1,0,0.0,0.2544447183609009,SET_GAIN,1
+SET_POWER_MODE,would you select the {power_mode} power profile,bm_george,1,0,0.0,0.5097189545631409,SET_GAIN,1
+SET_POWER_MODE,would you set the operating mode to normal,bm_george,1,0,0.0,0.40616777539253235,DISABLE_FILTER,1
+SET_POWER_MODE,would you set the operating mode to power saving,bm_george,1,0,0.0,0.41568759083747864,ADJUST_GAIN,1
+SET_THRESHOLD,can you change channel {channel} {feature} threshold to minus eighteen db,bm_george,1,1,1.0,0.666799783706665,,0
+SET_THRESHOLD,can you change channel {channel} {feature} threshold to minus thirty db,af_bella,2,2,1.0,0.6753140985965729,,0
+SET_THRESHOLD,can you change channel {channel} {feature} threshold to {value} db,af_bella,1,1,1.0,0.8379923701286316,,0
+SET_THRESHOLD,can you change channel {channel} {feature} threshold to {value} db,bm_george,2,2,1.0,0.7359459698200226,,0
+SET_THRESHOLD,can you change channel {channel} {feature} threshold to {value} decibels,af_bella,3,2,0.6666666666666666,0.5954567193984985,SET_FILTER,1
+SET_THRESHOLD,can you change channel {channel} {feature} threshold to {value} decibels,bm_george,4,4,1.0,0.6002223789691925,,0
+SET_THRESHOLD,change the {feature} threshold to minus eighteen db,bm_george,1,0,0.0,0.731014609336853,SET_FILTER,1
+SET_THRESHOLD,change the {feature} threshold to minus six db,bm_george,1,1,1.0,0.39735302329063416,,0
+SET_THRESHOLD,change the {feature} threshold to minus thirty db,bm_george,1,1,1.0,0.6224437355995178,,0
+SET_THRESHOLD,change the {feature} threshold to minus twenty four db,bm_george,1,1,1.0,0.6724822521209717,,0
+SET_THRESHOLD,change the {feature} threshold to {value} db,af_bella,2,1,0.5,0.5422327816486359,SET_FILTER,1
+SET_THRESHOLD,change the {feature} threshold to {value} db,bm_george,1,1,1.0,0.628440260887146,,0
+SET_THRESHOLD,change the {feature} threshold to {value} decibels,bm_george,1,1,1.0,0.7453891038894653,,0
+SET_THRESHOLD,channel {channel} should have a {feature} threshold at minus eighteen db,af_bella,3,3,1.0,0.790730615456899,,0
+SET_THRESHOLD,channel {channel} should have a {feature} threshold at minus eighteen db,bm_george,3,3,1.0,0.8199676473935446,,0
+SET_THRESHOLD,channel {channel} should have a {feature} threshold at minus six db,af_bella,1,1,1.0,0.48411330580711365,,0
+SET_THRESHOLD,channel {channel} should have a {feature} threshold at minus six db,bm_george,2,2,1.0,0.8678967952728271,,0
+SET_THRESHOLD,channel {channel} should have a {feature} threshold at minus thirty db,bm_george,1,1,1.0,0.8779601454734802,,0
+SET_THRESHOLD,channel {channel} should have a {feature} threshold at minus twelve db,af_bella,1,1,1.0,0.8750447034835815,,0
+SET_THRESHOLD,channel {channel} should have a {feature} threshold at minus twelve db,bm_george,2,2,1.0,0.7980348765850067,,0
+SET_THRESHOLD,channel {channel} should have a {feature} threshold at minus twenty four db,af_bella,2,2,1.0,0.8015793561935425,,0
+SET_THRESHOLD,channel {channel} should have a {feature} threshold at minus twenty four db,bm_george,2,2,1.0,0.8059823513031006,,0
+SET_THRESHOLD,channel {channel} should have a {feature} threshold at {value} db,af_bella,8,7,0.875,0.6974043846130371,SET_GAIN,1
+SET_THRESHOLD,channel {channel} should have a {feature} threshold at {value} db,bm_george,5,5,1.0,0.8172045111656189,,0
+SET_THRESHOLD,channel {channel} should have a {feature} threshold at {value} decibels,af_bella,8,8,1.0,0.7504972666501999,,0
+SET_THRESHOLD,channel {channel} should have a {feature} threshold at {value} decibels,bm_george,6,6,1.0,0.7296167612075806,,0
+SET_THRESHOLD,configure channel {channel} {feature} threshold at minus eighteen db,af_bella,1,1,1.0,0.8422676920890808,,0
+SET_THRESHOLD,configure channel {channel} {feature} threshold at minus eighteen db,bm_george,2,2,1.0,0.7433590590953827,,0
+SET_THRESHOLD,configure channel {channel} {feature} threshold at minus six db,af_bella,2,2,1.0,0.8120088875293732,,0
+SET_THRESHOLD,configure channel {channel} {feature} threshold at minus six db,bm_george,1,1,1.0,0.7406190633773804,,0
+SET_THRESHOLD,configure channel {channel} {feature} threshold at minus thirty db,af_bella,1,1,1.0,0.8274924755096436,,0
+SET_THRESHOLD,configure channel {channel} {feature} threshold at minus thirty db,bm_george,1,1,1.0,0.7980998158454895,,0
+SET_THRESHOLD,configure channel {channel} {feature} threshold at minus twelve db,af_bella,3,3,1.0,0.8436506787935892,,0
+SET_THRESHOLD,configure channel {channel} {feature} threshold at minus twenty four db,bm_george,1,1,1.0,0.8247858285903931,,0
+SET_THRESHOLD,configure channel {channel} {feature} threshold at {value} db,af_bella,6,6,1.0,0.8075482944647471,,0
+SET_THRESHOLD,configure channel {channel} {feature} threshold at {value} db,bm_george,7,6,0.8571428571428571,0.7089014053344727,SET_FILTER,1
+SET_THRESHOLD,configure channel {channel} {feature} threshold at {value} decibels,af_bella,6,6,1.0,0.6672829786936442,,0
+SET_THRESHOLD,configure channel {channel} {feature} threshold at {value} decibels,bm_george,11,11,1.0,0.6436828049746427,,0
+SET_THRESHOLD,could you change channel {channel} {feature} threshold to minus eighteen db,af_bella,1,1,1.0,0.7598885297775269,,0
+SET_THRESHOLD,could you change channel {channel} {feature} threshold to minus six db,bm_george,1,1,1.0,0.7821234464645386,,0
+SET_THRESHOLD,could you change channel {channel} {feature} threshold to minus thirty db,bm_george,1,1,1.0,0.5809862017631531,,0
+SET_THRESHOLD,could you change channel {channel} {feature} threshold to minus twelve db,af_bella,1,1,1.0,0.547860324382782,,0
+SET_THRESHOLD,could you change channel {channel} {feature} threshold to minus twelve db,bm_george,1,1,1.0,0.5320954918861389,,0
+SET_THRESHOLD,could you change channel {channel} {feature} threshold to minus twenty four db,bm_george,2,2,1.0,0.6492537558078766,,0
+SET_THRESHOLD,could you change channel {channel} {feature} threshold to {value} db,af_bella,2,2,1.0,0.7416858077049255,,0
+SET_THRESHOLD,could you change channel {channel} {feature} threshold to {value} db,bm_george,4,4,1.0,0.6914637535810471,,0
+SET_THRESHOLD,could you change channel {channel} {feature} threshold to {value} decibels,af_bella,5,5,1.0,0.5737456321716309,,0
+SET_THRESHOLD,could you change channel {channel} {feature} threshold to {value} decibels,bm_george,5,5,1.0,0.6688355445861817,,0
+SET_THRESHOLD,make the {feature} threshold minus eighteen db,af_bella,1,0,0.0,0.42400887608528137,SET_FILTER,1
+SET_THRESHOLD,make the {feature} threshold minus thirty db,af_bella,1,0,0.0,0.3664192259311676,SET_GAIN,1
+SET_THRESHOLD,make the {feature} threshold minus twelve db,af_bella,1,0,0.0,0.4582051932811737,SET_GAIN,1
+SET_THRESHOLD,make the {feature} threshold {value} db,af_bella,1,0,0.0,0.5176203846931458,ADJUST_GAIN,1
+SET_THRESHOLD,make the {feature} threshold {value} db,bm_george,1,0,0.0,0.8193739056587219,SET_FILTER,1
+SET_THRESHOLD,make the {feature} threshold {value} decibels,bm_george,2,1,0.5,0.6066066026687622,SET_FILTER,1
+SET_THRESHOLD,please change the {feature} threshold to minus thirty db,af_bella,1,0,0.0,0.5783883333206177,SET_FILTER,1
+SET_THRESHOLD,please change the {feature} threshold to minus twelve db,af_bella,1,0,0.0,0.41212913393974304,SET_FILTER,1
+SET_THRESHOLD,please change the {feature} threshold to minus twenty four db,bm_george,1,1,1.0,0.7390651106834412,,0
+SET_THRESHOLD,please change the {feature} threshold to {value} db,bm_george,1,0,0.0,0.9009276032447815,SET_FILTER,1
+SET_THRESHOLD,please set channel {channel} {feature} threshold at minus eighteen db,af_bella,1,1,1.0,0.8169962763786316,,0
+SET_THRESHOLD,please set channel {channel} {feature} threshold at minus six db,af_bella,2,2,1.0,0.8442073464393616,,0
+SET_THRESHOLD,please set channel {channel} {feature} threshold at minus six db,bm_george,1,1,1.0,0.8296235799789429,,0
+SET_THRESHOLD,please set channel {channel} {feature} threshold at minus thirty db,af_bella,2,2,1.0,0.7821347713470459,,0
+SET_THRESHOLD,please set channel {channel} {feature} threshold at minus thirty db,bm_george,1,1,1.0,0.7159130573272705,,0
+SET_THRESHOLD,please set channel {channel} {feature} threshold at minus twelve db,bm_george,1,1,1.0,0.7776540517807007,,0
+SET_THRESHOLD,please set channel {channel} {feature} threshold at minus twenty four db,af_bella,1,1,1.0,0.7481531500816345,,0
+SET_THRESHOLD,please set channel {channel} {feature} threshold at minus twenty four db,bm_george,3,3,1.0,0.755928119023641,,0
+SET_THRESHOLD,please set channel {channel} {feature} threshold at {value} db,af_bella,5,4,0.8,0.7180854380130768,SET_GAIN,1
+SET_THRESHOLD,please set channel {channel} {feature} threshold at {value} db,bm_george,8,7,0.875,0.7599420323967934,SET_FILTER,1
+SET_THRESHOLD,please set channel {channel} {feature} threshold at {value} decibels,af_bella,11,11,1.0,0.6973672455007379,,0
+SET_THRESHOLD,please set channel {channel} {feature} threshold at {value} decibels,bm_george,10,10,1.0,0.6760550260543823,,0
+SET_THRESHOLD,put channel {channel} threshold at minus eighteen db,af_bella,2,0,0.0,0.6517415791749954,SET_FILTER,1
+SET_THRESHOLD,put channel {channel} threshold at minus eighteen db,bm_george,1,0,0.0,0.8531015515327454,SET_FILTER,1
+SET_THRESHOLD,put channel {channel} threshold at minus six db,af_bella,1,0,0.0,0.6721832752227783,SET_GAIN,1
+SET_THRESHOLD,put channel {channel} threshold at minus six db,bm_george,1,0,0.0,0.5586333274841309,SET_FILTER,1
+SET_THRESHOLD,put channel {channel} threshold at minus thirty db,af_bella,2,0,0.0,0.5068213641643524,SET_GAIN,2
+SET_THRESHOLD,put channel {channel} threshold at minus thirty db,bm_george,1,0,0.0,0.4975396990776062,SET_FILTER,1
+SET_THRESHOLD,put channel {channel} threshold at minus twelve db,af_bella,2,0,0.0,0.39143526554107666,SET_GAIN,1
+SET_THRESHOLD,put channel {channel} threshold at minus twelve db,bm_george,1,0,0.0,0.5706288814544678,SET_FILTER,1
+SET_THRESHOLD,put channel {channel} threshold at minus twenty four db,af_bella,1,0,0.0,0.3918328285217285,SET_FILTER,1
+SET_THRESHOLD,put channel {channel} threshold at minus twenty four db,bm_george,1,0,0.0,0.4745151996612549,SET_FILTER,1
+SET_THRESHOLD,put channel {channel} threshold at {value} db,af_bella,9,0,0.0,0.6158162785900964,SET_GAIN,4
+SET_THRESHOLD,put channel {channel} threshold at {value} db,bm_george,9,1,0.1111111111111111,0.5420193175474802,SET_FILTER,6
+SET_THRESHOLD,put channel {channel} threshold at {value} decibels,af_bella,6,0,0.0,0.5220887660980225,SET_FILTER,6
+SET_THRESHOLD,put channel {channel} threshold at {value} decibels,bm_george,6,2,0.3333333333333333,0.5603770067294439,SET_FILTER,4
+SET_THRESHOLD,the {feature} should use a threshold of minus eighteen db,bm_george,1,1,1.0,0.7705527544021606,,0
+SET_THRESHOLD,the {feature} should use a threshold of minus twenty four db,bm_george,1,1,1.0,0.8607853651046753,,0
+SET_THRESHOLD,the {feature} should use a threshold of {value} db,af_bella,1,0,0.0,0.4236835837364197,ADJUST_GAIN,1
+SET_THRESHOLD,the {feature} should use a threshold of {value} db,bm_george,2,1,0.5,0.567278265953064,ADJUST_GAIN,1
+SET_THRESHOLD,the {feature} should use a threshold of {value} decibels,bm_george,1,1,1.0,0.6994063854217529,,0
+SET_THRESHOLD,would you change channel {channel} {feature} threshold to minus eighteen db,af_bella,1,1,1.0,0.5937176942825317,,0
+SET_THRESHOLD,would you change channel {channel} {feature} threshold to minus eighteen db,bm_george,1,1,1.0,0.7497857809066772,,0
+SET_THRESHOLD,would you change channel {channel} {feature} threshold to minus six db,bm_george,1,1,1.0,0.6378360390663147,,0
+SET_THRESHOLD,would you change channel {channel} {feature} threshold to minus thirty db,bm_george,1,1,1.0,0.8064290285110474,,0
+SET_THRESHOLD,would you change channel {channel} {feature} threshold to minus twelve db,af_bella,1,1,1.0,0.8245054483413696,,0
+SET_THRESHOLD,would you change channel {channel} {feature} threshold to minus twenty four db,af_bella,1,1,1.0,0.6529578566551208,,0
+SET_THRESHOLD,would you change channel {channel} {feature} threshold to {value} db,bm_george,2,2,1.0,0.6628507673740387,,0
+SET_THRESHOLD,would you change channel {channel} {feature} threshold to {value} decibels,af_bella,4,4,1.0,0.6606109887361526,,0
+SET_THRESHOLD,would you change channel {channel} {feature} threshold to {value} decibels,bm_george,2,2,1.0,0.6648787558078766,,0
+UNKNOWN,can you check tomorrow's weather,bm_george,1,0,0.0,0.2615799903869629,SET_GAIN,1
+UNKNOWN,can you find my phone,bm_george,1,1,1.0,0.5769924521446228,,0
+UNKNOWN,can you open messages,af_bella,1,1,1.0,0.6098467707633972,,0
+UNKNOWN,can you show battery status,af_bella,1,1,1.0,0.3597666323184967,,0
+UNKNOWN,can you show my appointments,af_bella,1,1,1.0,0.5968639254570007,,0
+UNKNOWN,can you show the current date,bm_george,1,0,0.0,0.5702643990516663,SET_GAIN,1
+UNKNOWN,check available storage,af_bella,1,1,1.0,0.2532678246498108,,0
+UNKNOWN,check charging,bm_george,1,1,1.0,0.5937338471412659,,0
+UNKNOWN,check for system updates,af_bella,2,2,1.0,0.5641375780105591,,0
+UNKNOWN,check free storage,af_bella,1,1,1.0,0.7703918814659119,,0
+UNKNOWN,check mobile signal,bm_george,1,0,0.0,0.22468605637550354,ENABLE_FEATURE,1
+UNKNOWN,check storage usage,af_bella,1,1,1.0,0.6123188138008118,,0
+UNKNOWN,check storage usage,bm_george,1,0,0.0,0.34343603253364563,QUERY_STATUS,1
+UNKNOWN,check the charging status,af_bella,1,1,1.0,0.40678927302360535,,0
+UNKNOWN,check the signal,bm_george,1,1,1.0,0.583465576171875,,0
+UNKNOWN,check tomorrow's weather,af_bella,2,0,0.0,0.296614408493042,ENABLE_FEATURE,2
+UNKNOWN,could you check for system updates,bm_george,1,0,0.0,0.44507309794425964,ADJUST_GAIN,1
+UNKNOWN,could you open contacts,af_bella,1,1,1.0,0.6078674793243408,,0
+UNKNOWN,could you open my email,bm_george,1,0,0.0,0.4032086431980133,SET_GAIN,1
+UNKNOWN,could you open the camera,bm_george,1,0,0.0,0.2516850531101227,QUERY_STATUS,1
+UNKNOWN,could you play a podcast,bm_george,1,0,0.0,0.6803255677223206,SET_GAIN,1
+UNKNOWN,could you show the game score,af_bella,1,1,1.0,0.5374603271484375,,0
+UNKNOWN,i need to check for system updates,bm_george,1,0,0.0,0.5881288051605225,SET_GAIN,1
+UNKNOWN,i need to check storage usage,af_bella,1,0,0.0,0.2096771001815796,QUERY_STATUS,1
+UNKNOWN,i need to check tomorrow's weather,af_bella,1,0,0.0,0.21316099166870117,ENABLE_FEATURE,1
+UNKNOWN,i need to find my phone,bm_george,1,0,0.0,0.2304433435201645,QUERY_STATUS,1
+UNKNOWN,i need to open contacts,bm_george,1,0,0.0,0.531669557094574,SET_GAIN,1
+UNKNOWN,i need to open messages,bm_george,1,0,0.0,0.5665993690490723,SET_GAIN,1
+UNKNOWN,i need to open my email,af_bella,1,1,1.0,0.5081906318664551,,0
+UNKNOWN,i need to open the browser,bm_george,1,0,0.0,0.4747529923915863,SET_GAIN,1
+UNKNOWN,i need to open the camera,af_bella,1,1,1.0,0.49999284744262695,,0
+UNKNOWN,i need to play a podcast,bm_george,1,0,0.0,0.6703547835350037,SET_GAIN,1
+UNKNOWN,i need to read notifications,bm_george,1,0,0.0,0.5446420311927795,SET_GAIN,1
+UNKNOWN,i need to set a reminder,bm_george,1,0,0.0,0.28070375323295593,ADJUST_GAIN,1
+UNKNOWN,i need to set an alarm,bm_george,1,0,0.0,0.32709673047065735,ADJUST_GAIN,1
+UNKNOWN,i need to show battery status,bm_george,1,0,0.0,0.7256627082824707,SET_GAIN,1
+UNKNOWN,i need to show my appointments,af_bella,1,1,1.0,0.2523013651371002,,0
+UNKNOWN,i need to show network status,af_bella,1,0,0.0,0.22769777476787567,SET_POWER_MODE,1
+UNKNOWN,i need to show room temperature,af_bella,1,0,0.0,0.24553868174552917,ENABLE_FEATURE,1
+UNKNOWN,i need to show the current date,af_bella,1,0,0.0,0.23815275728702545,ENABLE_FEATURE,1
+UNKNOWN,i need to show the game score,bm_george,1,0,0.0,0.3909265100955963,SET_GAIN,1
+UNKNOWN,i need to show today's schedule,af_bella,1,1,1.0,0.5941449403762817,,0
+UNKNOWN,open notes,af_bella,1,1,1.0,0.75505530834198,,0
+UNKNOWN,open recent calls,bm_george,2,0,0.0,0.44367869198322296,SET_GAIN,2
+UNKNOWN,open the clock,bm_george,1,1,1.0,0.7116893529891968,,0
+UNKNOWN,open the clock app,af_bella,1,1,1.0,0.7441793084144592,,0
+UNKNOWN,open the notes app,af_bella,1,1,1.0,0.7810283899307251,,0
+UNKNOWN,play a podcast,af_bella,1,1,1.0,0.9033846855163574,,0
+UNKNOWN,play a podcast,bm_george,1,1,1.0,0.6015918850898743,,0
+UNKNOWN,please check available storage,bm_george,1,0,0.0,0.3059614598751068,ADJUST_GAIN,1
+UNKNOWN,please check for system updates,af_bella,1,0,0.0,0.20202240347862244,QUERY_STATUS,1
+UNKNOWN,please check mobile signal,bm_george,1,0,0.0,0.28867602348327637,SET_POWER_MODE,1
+UNKNOWN,please check storage usage,bm_george,1,0,0.0,0.49881553649902344,ADJUST_GAIN,1
+UNKNOWN,please check the charging status,bm_george,1,0,0.0,0.4790491759777069,ADJUST_GAIN,1
+UNKNOWN,please check tomorrow's weather,bm_george,1,0,0.0,0.3734780550003052,ADJUST_GAIN,1
+UNKNOWN,please open contacts,af_bella,1,1,1.0,0.6157387495040894,,0
+UNKNOWN,please open recent calls,af_bella,1,1,1.0,0.18103967607021332,,0
+UNKNOWN,please open the clock app,bm_george,1,0,0.0,0.23757952451705933,QUERY_STATUS,1
+UNKNOWN,please open the notes app,af_bella,1,1,1.0,0.639611005783081,,0
+UNKNOWN,please play a podcast,af_bella,1,1,1.0,0.5498716235160828,,0
+UNKNOWN,please read notifications,af_bella,1,0,0.0,0.19394488632678986,RESET_CONFIGURATION,1
+UNKNOWN,please show battery status,bm_george,1,0,0.0,0.3332158029079437,ADJUST_GAIN,1
+UNKNOWN,please show network status,bm_george,1,0,0.0,0.4409988522529602,SET_GAIN,1
+UNKNOWN,please show room temperature,bm_george,1,0,0.0,0.24097082018852234,ENABLE_FEATURE,1
+UNKNOWN,please show the current date,af_bella,1,1,1.0,0.5528244376182556,,0
+UNKNOWN,please show the game score,af_bella,1,1,1.0,0.655316948890686,,0
+UNKNOWN,please show the next reminder,af_bella,1,0,0.0,0.37410876154899597,SET_POWER_MODE,1
+UNKNOWN,please show tomorrow's appointments,af_bella,1,1,1.0,0.22499847412109375,,0
+UNKNOWN,please tell me the current weekday,bm_george,1,0,0.0,0.24116267263889313,SET_POWER_MODE,1
+UNKNOWN,read notifications,af_bella,2,2,1.0,0.5926358103752136,,0
+UNKNOWN,show battery status,bm_george,2,0,0.0,0.2124064937233925,SET_POWER_MODE,2
+UNKNOWN,show network status,af_bella,1,1,1.0,0.6670738458633423,,0
+UNKNOWN,show network status,bm_george,1,0,0.0,0.22924678027629852,SET_POWER_MODE,1
+UNKNOWN,show room temperature,af_bella,2,2,1.0,0.6371693909168243,,0
+UNKNOWN,show the current date,af_bella,1,1,1.0,0.6882174611091614,,0
+UNKNOWN,show the current date,bm_george,1,1,1.0,0.4080772399902344,,0
+UNKNOWN,show the current weekday,bm_george,1,0,0.0,0.23804841935634613,QUERY_STATUS,1
+UNKNOWN,show the game score,af_bella,1,1,1.0,0.5497193336486816,,0
+UNKNOWN,show the game score,bm_george,1,1,1.0,0.19284796714782715,,0
+UNKNOWN,show the next reminder,af_bella,1,1,1.0,0.6799944043159485,,0
+UNKNOWN,show the next reminder,bm_george,1,1,1.0,0.40417903661727905,,0
+UNKNOWN,show tomorrow's appointments,af_bella,2,0,0.0,0.17952128499746323,ADJUST_GAIN,2
+UNKNOWN,show unread messages,bm_george,2,0,0.0,0.5589895844459534,SET_GAIN,2
+UNKNOWN,what's the weekday,af_bella,1,1,1.0,0.7814110517501831,,0
+UNKNOWN,would you check storage usage,af_bella,1,1,1.0,0.43229934573173523,,0
+UNKNOWN,would you read notifications,bm_george,1,0,0.0,0.5266246795654297,SET_GAIN,1
+UNKNOWN,would you set an alarm,af_bella,1,1,1.0,0.6886227130889893,,0
+UNKNOWN,would you show network status,bm_george,1,0,0.0,0.6381183862686157,SET_GAIN,1
+UNKNOWN,would you show room temperature,bm_george,1,0,0.0,0.197416752576828,QUERY_STATUS,1

@@ -1,0 +1,36 @@
+{
+  "run_tracking_version": 1,
+  "run_id": "2026-10-28_172316_637955",
+  "random_seed": 12345,
+  "model": {
+    "feature_dim": 40,
+    "d_model": 64,
+    "num_heads": 4,
+    "ffn_dim": 128,
+    "num_layers": 2,
+    "max_position_length": 224
+  },
+  "training": {
+    "batch_size": 16,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "requested_epochs": 20
+  },
+  "dataset": {
+    "train_manifest": "data/speech/text_v2_speech_v2/manifests/train.jsonl",
+    "validation_manifest": "data/speech/text_v2_speech_v2/manifests/validation.jsonl",
+    "train_samples": 6199,
+    "validation_samples": 2527,
+    "train_manifest_sha256": "f41fb8470b44d08110ba803c63552cbe222c5ed411fed89116cf64cc8cfa44e0",
+    "validation_manifest_sha256": "87b0326d05176311d90a4ce4434af555d907345b5b8606bd2e1fd8452f8d78f5"
+  },
+  "preprocessing": {
+    "normalization_file": "data/preprocessing/text_v2_speech_v2/normalization.json",
+    "normalization_sha256": "8c72f85bed4bd989911f672cf9eca4e6598392504638896259be1f1148239f5a"
+  },
+  "resume": {
+    "resumed": false,
+    "checkpoint": null
+  }
+}
